@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02T02:21:36.387785+05:30",
+  "timestamp": "2026-12-02T03:13:48.392378+05:30",
   "tiers": {
     "largecap": {
       "tier": "largecap",
@@ -778,7 +778,7 @@
           "macd": "Bullish (above signal)",
           "sma50": NaN,
           "sma200": NaN,
-          "support": 4618.03
+          "support": 4618.02
         },
         {
           "ticker": "BANKBARODA.NS",
@@ -5851,5 +5851,5 @@
       ]
     }
   },
-  "generated_at": "02 Dec 2026 02:21 IST"
+  "generated_at": "02 Dec 2026 03:13 IST"
 }
