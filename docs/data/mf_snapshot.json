@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-03T08:23:12.938141+05:30",
+  "timestamp": "2026-12-03T22:35:09.198773+05:30",
   "total_invested": 1305167.46,
-  "total_current": 1502403.95,
-  "total_pnl": 197236.49,
-  "total_pnl_pct": 15.11,
+  "total_current": 1501902.74,
+  "total_pnl": 196735.28,
+  "total_pnl_pct": 15.07,
   "sip_recorded_today": 0,
   "funds": [
     {
@@ -53,11 +53,11 @@
       "name": "Parag Parikh Flexi Cap Fund - Direct Plan - Growth",
       "units": 536.342,
       "avg_nav": 85.7617,
-      "current_nav": 97.4443,
+      "current_nav": 96.5098,
       "invested": 45997.6,
-      "current_value": 52263.47,
-      "pnl": 6265.87,
-      "pnl_pct": 13.62,
+      "current_value": 51762.26,
+      "pnl": 5764.66,
+      "pnl_pct": 12.53,
       "sip_amount": 0,
       "sip_date": 1,
       "last_sip_recorded": ""
