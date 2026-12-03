@@ -1,6 +1,6 @@
 {
-  "date": "02 Dec 2026",
-  "timestamp": "2026-12-02T03:15:17.873970+05:30",
+  "date": "03 Dec 2026",
+  "timestamp": "2026-12-03T07:28:28.501034+05:30",
   "portfolio_actions": {
     "ADANIENT.NS": {
       "dividends": [
@@ -168,12 +168,7 @@
       "error": null
     },
     "RELIANCE.NS": {
-      "dividends": [
-        {
-          "date": "2026-06-05",
-          "amount": 6.0
-        }
-      ],
+      "dividends": [],
       "splits": [],
       "calendar": {},
       "error": null
