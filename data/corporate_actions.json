@@ -1,6 +1,6 @@
 {
-  "date": "04 Dec 2026",
-  "timestamp": "2026-12-04T10:11:52.398536+05:30",
+  "date": "07 Dec 2026",
+  "timestamp": "2026-12-07T18:33:11.226565+05:30",
   "portfolio_actions": {
     "ADANIENT.NS": {
       "dividends": [
@@ -39,12 +39,7 @@
           "amount": 3.25
         }
       ],
-      "splits": [
-        {
-          "date": "2025-12-05",
-          "ratio": "5.0"
-        }
-      ],
+      "splits": [],
       "calendar": {},
       "error": null
     },
@@ -357,10 +352,6 @@
     },
     "INFY.NS": {
       "dividends": [
-        {
-          "date": "2026-06-10",
-          "amount": 25.0
-        },
         {
           "date": "2026-11-03",
           "amount": 26.0
