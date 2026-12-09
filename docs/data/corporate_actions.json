@@ -1,14 +1,9 @@
 {
-  "date": "08 Dec 2026",
-  "timestamp": "2026-12-08T20:16:41.315631+05:30",
+  "date": "09 Dec 2026",
+  "timestamp": "2026-12-09T21:50:33.782109+05:30",
   "portfolio_actions": {
     "ADANIENT.NS": {
-      "dividends": [
-        {
-          "date": "2026-06-12",
-          "amount": 1.3
-        }
-      ],
+      "dividends": [],
       "splits": [],
       "calendar": {},
       "error": null
@@ -175,12 +170,7 @@
       "error": null
     },
     "TMCV.NS": {
-      "dividends": [
-        {
-          "date": "2026-06-12",
-          "amount": 4.0
-        }
-      ],
+      "dividends": [],
       "splits": [],
       "calendar": {},
       "error": null
@@ -377,12 +367,7 @@
       "error": null
     },
     "TATASTEEL.NS": {
-      "dividends": [
-        {
-          "date": "2026-06-12",
-          "amount": 4.0
-        }
-      ],
+      "dividends": [],
       "splits": [],
       "calendar": {},
       "error": null
