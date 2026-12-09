@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T21:54:22.691781+05:30",
+  "timestamp": "2026-12-09T22:38:55.524441+05:30",
   "tiers": {
     "largecap": {
       "tier": "largecap",
@@ -171,7 +171,7 @@
           "macd": "Bullish (above signal)",
           "sma50": 6895.33,
           "sma200": 6870.81,
-          "support": 4618.03
+          "support": 4618.02
         },
         {
           "ticker": "TECHM.NS",
@@ -439,7 +439,7 @@
           "macd": "Bullish (above signal)",
           "sma50": 6895.33,
           "sma200": 6870.81,
-          "support": 4618.03
+          "support": 4618.02
         },
         {
           "ticker": "TECHM.NS",
@@ -6293,5 +6293,5 @@
       ]
     }
   },
-  "generated_at": "09 Dec 2026 21:54 IST"
+  "generated_at": "09 Dec 2026 22:38 IST"
 }
