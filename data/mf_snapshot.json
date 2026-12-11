@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-11T12:59:50.457826+05:30",
-  "total_invested": 1305167.46,
-  "total_current": 1504093.12,
-  "total_pnl": 198925.66,
-  "total_pnl_pct": 15.24,
+  "timestamp": "2026-12-12T01:28:16.877416+05:30",
+  "total_invested": 810699.88,
+  "total_current": 1009634.48,
+  "total_pnl": 198934.6,
+  "total_pnl_pct": 24.54,
   "sip_recorded_today": 0,
   "funds": [
     {
@@ -16,20 +16,6 @@
       "current_value": 920299.11,
       "pnl": 180626.84,
       "pnl_pct": 24.42,
-      "sip_amount": 27500,
-      "sip_date": 1,
-      "last_sip_recorded": "2026-12-01"
-    },
-    {
-      "scheme_code": "152243",
-      "name": "DSP Nifty Smallcap250 Quality 50 Index Fund - Direct - Growth",
-      "units": 44713.398,
-      "avg_nav": 11.0586,
-      "current_nav": 11.0584,
-      "invested": 494467.58,
-      "current_value": 494458.64,
-      "pnl": -8.94,
-      "pnl_pct": -0.0,
       "sip_amount": 27500,
       "sip_date": 1,
       "last_sip_recorded": "2026-12-01"
