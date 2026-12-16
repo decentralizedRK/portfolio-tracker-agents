@@ -1,6 +1,6 @@
 {
   "date": "16 Dec 2026",
-  "timestamp": "2026-12-16T05:06:27.115504+05:30",
+  "timestamp": "2026-12-16T19:39:48.284043+05:30",
   "portfolio_actions": {
     "ADANIENT.NS": {
       "dividends": [],
@@ -176,12 +176,7 @@
       "error": null
     },
     "TMPV.NS": {
-      "dividends": [
-        {
-          "date": "2026-06-19",
-          "amount": 3.0
-        }
-      ],
+      "dividends": [],
       "splits": [],
       "calendar": {},
       "error": null
@@ -282,12 +277,7 @@
       "error": null
     },
     "HDFCBANK.NS": {
-      "dividends": [
-        {
-          "date": "2026-06-19",
-          "amount": 13.0
-        }
-      ],
+      "dividends": [],
       "splits": [],
       "calendar": {},
       "error": null
@@ -416,12 +406,7 @@
       "error": null
     },
     "POLYCAB.NS": {
-      "dividends": [
-        {
-          "date": "2026-06-19",
-          "amount": 47.0
-        }
-      ],
+      "dividends": [],
       "splits": [],
       "calendar": {},
       "error": null
