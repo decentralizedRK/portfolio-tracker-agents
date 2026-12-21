@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-21T16:30:38.852590+05:30",
+  "timestamp": "2026-12-22T03:56:25.102976+05:30",
   "total_invested": 1305167.46,
-  "total_current": 1537291.3,
-  "total_pnl": 232123.84,
-  "total_pnl_pct": 17.78,
+  "total_current": 1529494.56,
+  "total_pnl": 224327.1,
+  "total_pnl_pct": 17.19,
   "sip_recorded_today": 0,
   "funds": [
     {
@@ -11,11 +11,11 @@
       "name": "Quant Healthcare Fund - Direct Plan - Growth",
       "units": 46492.198,
       "avg_nav": 15.9096,
-      "current_nav": 20.4638,
+      "current_nav": 20.2961,
       "invested": 739672.27,
-      "current_value": 951407.04,
-      "pnl": 211734.77,
-      "pnl_pct": 28.63,
+      "current_value": 943610.3,
+      "pnl": 203938.03,
+      "pnl_pct": 27.57,
       "sip_amount": 27500,
       "sip_date": 1,
       "last_sip_recorded": "2026-12-01"
