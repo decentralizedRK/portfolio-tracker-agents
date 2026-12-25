@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T16:16:15.741604+05:30",
+  "timestamp": "2026-12-25T15:45:52.858296+05:30",
   "tiers": {
     "largecap": {
       "tier": "largecap",
@@ -1128,7 +1128,7 @@
           "macd": "Bearish (below signal)",
           "sma50": 7025.53,
           "sma200": 6959.24,
-          "support": 4618.03
+          "support": 4618.02
         },
         {
           "ticker": "BANKBARODA.NS",
@@ -3422,21 +3422,21 @@
           "tier": "largecap",
           "market_cap_crore": 71197.34,
           "mcap_rank": 99,
-          "current_price": 431.0,
+          "current_price": 447.25,
           "day_change_pct": 0.0,
-          "week_change_pct": -7.74,
+          "week_change_pct": -1.75,
           "momentum_score": -2,
           "action": "WATCH / AVOID",
           "action_emoji": "\ud83d\udfe1",
           "signals": [
-            "RSI 41.3 \u2014 recovering, watch for reversal",
+            "RSI 42.1 \u2014 recovering, watch for reversal",
             "MACD bearish \u2014 weak momentum",
             "Price below 50MA & 200MA \u2014 DOWNTREND"
           ],
-          "rsi": 41.3,
+          "rsi": 42.1,
           "trend": "DOWNTREND",
           "macd": "Bearish (below signal)",
-          "sma50": 449.75,
+          "sma50": 449.43,
           "sma200": null,
           "support": 407.0
         },
@@ -6369,5 +6369,5 @@
       ]
     }
   },
-  "generated_at": "24 Dec 2026 16:16 IST"
+  "generated_at": "25 Dec 2026 15:45 IST"
 }
