@@ -1,6 +1,6 @@
 {
-  "date": "25 Dec 2026",
-  "timestamp": "2026-12-25T16:27:33.519849+05:30",
+  "date": "28 Dec 2026",
+  "timestamp": "2026-12-28T16:38:40.873975+05:30",
   "portfolio_actions": {
     "ADANIENT.NS": {
       "dividends": [],
@@ -147,12 +147,7 @@
       "error": null
     },
     "RAYMONDLSL.NS": {
-      "dividends": [
-        {
-          "date": "2026-06-29",
-          "amount": 1.0
-        }
-      ],
+      "dividends": [],
       "splits": [],
       "calendar": {},
       "error": null
@@ -305,12 +300,7 @@
       "error": null
     },
     "BAJFINANCE.NS": {
-      "dividends": [
-        {
-          "date": "2026-06-30",
-          "amount": 6.0
-        }
-      ],
+      "dividends": [],
       "splits": [],
       "calendar": {},
       "error": null
