@@ -1,93 +1,61 @@
 {
   "date": "31 Dec 2026",
-  "timestamp": "2026-12-31T15:15:46.271181+05:30",
+  "timestamp": "2026-12-31T16:54:02.140017+05:30",
   "holding_news": {
+    "ADANIENT.NS": [
+      {
+        "title": "Half Yearly Results, Half yearly Earnings for Goodyear India - The Economic Times",
+        "publisher": "The Economic Times",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaHVucl96ai1SaTJPWFpvQllNRDVRQ0lfSS1yWXFta0VOd3ZKaF95MXprMTFKZFl5V3JPU1JMNXY2X3ZxN0JlQU1xbUE4MFNIVkxONlduMHpJNk84VFM3NzFCR0JnY3ZYNlNOcncxSXBDbHNsRG1VbjhNNm9LZnVJeVRXZjNXU25CcTU1TGhwd29WQQ?oc=5",
+        "age_h": 75.4
+      },
+      {
+        "title": "Adani Enterprises ADANIENT Trading Window Closure Q3 FY27 - Kalkine India",
+        "publisher": "Kalkine India",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOU1zUFRsZlBqSEg4ekpjeFQ5UjlHS1NTc0JKLWx5ZnV2czdLbU96TkRsNkdrMWV3OWFFanhhOGk1bTFTMjMyMXE5TC1LSUozVEtqRjM2d0JiVHpGTldBVXh1cmo2aDktai12TU95REN5V2ctU0F4ZjFNR0J4T2lkbXc4VlBRbjNTNm5tZ0FxOTctUTd6aUJoMEZsRk9LSnRMWGxKNnU3N0NjaXA0UFdzV3czVGFxcTQ?oc=5",
+        "age_h": 75.9
+      }
+    ],
     "BEL.NS": [
       {
-        "title": "Bharat Electronics Share Price Today (NSE: BEL): P/E & Financials - Trade Brains Portal",
-        "publisher": "Trade Brains Portal",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KM3JKU3YyY29sT01WdlZWaDBvS21FUzFzSTNfS0xjZU1UQUZXX29JVGVOR0h3VkZpa1JTTWo1RUJXNUhwU19PSkc3dGRORy14Z1E?oc=5",
-        "age_h": 5.2
+        "title": "Why is market falling today? Sensex slides 600 points, Nifty below 25,200. 5 factors driving bulls away - The Economic Times",
+        "publisher": "The Economic Times",
+        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNMWVPeXZ4UkRLVVFMcnllU0dnMXlIUEZpRFRqTjkxY3A2UVBxNVJlYzFrNlgxQmZhMVRNaGsyQ1NvZDRRLVpWSmZmZ0xibGNlZ3A3T1BWSHZLNDkybkEybERueHhISUVqZjBDc0dLTFBiSzg3eGRod1VhUEw3Zld6VVowZGp6dl9uZ1dadll0Vk9adWVqS3lkTGpPTFR4SHlOeTVqbndfYy15TWI5dTd3SFV4X1pmTzcwR3NwSGpqZ0NlZkZBUGZxWVVKR0pfbzBmYVZBbDFFOHlyRDZEWG9wQ2M1YWJ6ZGprbjFhNjVkWEk3RzR5TkwtOXFieEJic1JHNmJN0gGIAkFVX3lxTE8yVExRaVJ0T0stMzYyTUpBcWdIRDBnbFlQbk9zdUFnT0FXV3dXVjR0UGlxYjBwbEVEZ3JuVS05bVd6dmN0TGZKR2dwNzFqRi1yMDAxQk1kYWxmRUtGcHhpeFdTSFNqaGdzOGhhQjhuTFJVSjZJODhIZDZCdVBrVlhsWWNzR1Z5cEtjUzlEN1Q2YU0wQXl5UHEwM1FsZlBMOFRjeDVwNUk3aUs5Qi1FTEJwSWwxb0dhNjB0ZjN5Y0h5TlZveWZWcWRCZTJjcHFiajYtSWN3cXE3RTdnaEVZY1ZSd0lQeWY5eGdnTnNHVDkxM25ZVHlKTTdCZGZJajJ6ME5IanhMc3hkZw?oc=5",
+        "age_h": 51.5
       },
       {
-        "title": "Millworks Technologies Limited Share Price - Business Today",
-        "publisher": "Business Today",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWEhldW5HZ3hTcE45TzRaUzFBdGlsX1pPbk1UTEdTV2RscnpkSHZYN0hTd2Rwcm14X1lUdF9xTUJwWF8yOWpOMzJaT05lVmY1cTNVeDl6azZ3MDZJbF9EWDVPekhnZWRSNzNTbzdSbkdEWkxUNGIwOEhuMGFzeEVIeUxwRlM3TVpkOV9IZzFR?oc=5",
-        "age_h": 39.4
-      },
-      {
-        "title": "BEL Share Price - Upstox",
+        "title": "Bharat Dynamics Share Price - Live NSE: BDL Stock Price & Chart - Upstox",
         "publisher": "Upstox",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44WFByaXRzWFpibVRlQnNwRXltYjJ0d0gzaVJ1dEVCSUJUeVFKWnpqdVNPemtrRTFoQ1ZVa2hHLUIwbkJHUWZoWXI5MmNjOXJZRXRNNmNJSXg1ejVhX201MUhiMmgwRjV4SThMaW1R?oc=5",
-        "age_h": 22.1
-      }
-    ],
-    "CAMS.NS": [
-      {
-        "title": "National Stock Exchange Of India Ltd Share Price - Business Today",
-        "publisher": "Business Today",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdExIaHU2NElmaTQxdkNYOEgxNWlfWlR3TV9IOVcyci1DUHFlaTkwWlZiRjhLZkJEYnZ5QXlEZEljYWRvbzJxLTcwUmpjSk9FTUhZTGZUTUYzdjJUcjd4MGN2V0NGVS04aktuLS1SanNEb0R5VENrMy1ZbjliLTlSRS16eWZval91QWE1QUVxYWY4Z3FFLVE?oc=5",
-        "age_h": 41.7
-      },
-      {
-        "title": "National Stock Exchange of Ind Share Price - Live NSE Stock Price & Chart - Upstox",
-        "publisher": "Upstox",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YampiQS1ZVEFBaF9PbU1mcGROYjRFQzBtVXY2M1FYY3U0Vm0xSmhrbjFfT1g0NXVuVC1FbDhZUVRNbWdiRUFqaHhOVm16dmxibHBINA?oc=5",
-        "age_h": 70.1
-      }
-    ],
-    "CGPOWER.NS": [
-      {
-        "title": "CG Power & Industrial Solutions Stock: Price Action, Debt and Cash Readings - Kalkine India",
-        "publisher": "Kalkine India",
-        "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPNDV5Tjd2bHFBZl91bnNvSWkzdElfY1h2dUZxTDBQTEFNaEJ1MHVDWnFPSGI2Y2xKamdqODJ6ek5WSjEzc2o2ZWlNaExIdk80WWpPbTJRNnZKOE9HX3Jnb3l2TnZXMWVKSWVlbEJjOUhEb3JwRkt3OVVFTjZYYkpsODNfaVJtRWlkb0hrTzN4c0V0NDZPSTVoZEhNRjlublVucXB3bzJ5UnYwRTBXSUQ0dG00Z0NMODhCdXpxNlkwR3hLNjJNOTFIZkM2THRBRWg4R1kyQnRCSDlxdTlXbTEzaHJUdzJjd3NhbVhBR1ozeDBpNkZkaWpRQkt4UUxKbDV2VjRXX3l4dU01a1dvRUFLY0JSdw?oc=5",
-        "age_h": 3.8
-      },
-      {
-        "title": "Suzlon Energy Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-        "publisher": "NDTV Profit",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WN0NwU1p6Vzh2MVRTN3dYdkJCb1JKWVozTzVfanFtdmNTMTJLb1JkbUUzY2xwUV9jMVg5N01Ca0VOTDNvVlYzc3lhdC1VVjY5Z2VDRHBOclpxb0dQMlU3OV94QzVMU1d6NERXOVJlTDExeEV4WlJMNERR?oc=5",
-        "age_h": 73.8
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fWVlpMm1Ic242SEt1TVRtb3BVSWNsTFVEbEtoYUo4YXoya1FXdjRYRWxhdjlBcGYxN1V3d3lHOHpCMlNreDRUdXc1QjhZcFFad2VyNzk3Wm85REk3QkNhaHJUSVdOVXJzRXBHUkVyMA?oc=5",
+        "age_h": 29.6
       }
     ],
     "COFORGE.NS": [
       {
-        "title": "Coforge Share Price Today (NSE: COFORGE): P/E & Financials - Trade Brains Portal",
-        "publisher": "Trade Brains Portal",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mTG9WeUVBMW5YakJoRlFUdldNdmdjTXpvcWJKZE9kbHBzQW5MWFd4U2FTR0hQc2JYQmtNSU1xSEZ2M2toOVRXbnFKOFJfMkVoX0hXM1YzRQ?oc=5",
-        "age_h": 82.5
-      },
-      {
-        "title": "Coforge Share Price - Upstox",
-        "publisher": "Upstox",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9US3I1X0pBV2VvWTdZSE90dWhvY1FES1VvMnZ4b1JITGgzSk5KQUFtalBuX1VqT0F5cGtuRFhsbjRHSHlTR2t5Z3cxQktKRE1yUFREVWhmRVJiU2lwZ1BiZTI0YnY?oc=5",
-        "age_h": 29.2
-      },
-      {
-        "title": "Coforge Expands CXNova With Hyperspecialized AI Agents to Accelerate Digital Experience Design | EquityBulls - Howl.Link",
-        "publisher": "Howl.Link",
-        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBtVndFMzZwM091NnR4QUczbEtJblFTd0NWUmFfN2ZkUk1oVFUyeDl5UDJ4MEZwNHBVaFk4?oc=5",
-        "age_h": 19.3
+        "title": "Best AI stocks to buy in India: Netweb, Persistent Systems, TCS, Anant Raj, Techno Electric, Hitachi Energy, Coforge - Livemint",
+        "publisher": "Livemint",
+        "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNYVI5b19RWWxDRmxpdWpoVUVtTEJiOUtWZk9IV3BZTlRBQ1MyVURCSThaQ2hnZFhJTVJpeGR1b2hUOEU2UHgzcllGVzBCdkhXMExBOHJ5OUx2ZEpzSldCdk1MWjBOVGlIZ1k5cXR5anhqRk1ONVh4U1JnTVVSSV81VGxMeWw2ak9Nd3NyZXhmVm44WmhLVUpyUmpHQUJwbVNMOUlrVXItbVJvSFNPalhDelZmanB2dXREeklLN29sQ2thenBGdDZ3dnlCZ25xQ2lFZ1VVQkFfbHpGUkFoRkRPRXo3SC1pRjVjc1B6dUREM0pKbGJUa3dFMnI4ZWNUOEZmcnJ3cldSVVlHazDSAZACQVVfeXFMUEVDZWx4RnJEdmFYcXhqbWYwRzRTN0NwdXM2dkhqcmIxV0ZHYnRfd0hISkFtX0tuNnBUWlhscVBQLVhpUG1LMWJsQzB2V0dnVFZlZGZxeUVpQ2NZSE5zNXBWZHRkSk5sMUhNYnVucm5hb1JZMDlLNExuMVMtRk5WNEloWi11N0JHSVZsanpmQ20zRng3WkgtUG1IOW5RMEFHZUd3NXZJOUEzUkY0LTNtT29hQjNXbFVUcDVRUm8wcDB1OHRUbFVqV2JYWFcwWG1ENDFJYTF0UGxtRzVyc0dyT1A5OGM5YzRKTlE1bF9Ob0lKZTZlcU42OGQtVG15cVBUUXllcGtfZTA5X0dHNzV6aXg?oc=5",
+        "age_h": 1.9
       }
     ],
     "CYIENT.NS": [
       {
+        "title": "Cyient NSE:CYIENT Trading Window Closed Jan 2027 - Kalkine India",
+        "publisher": "Kalkine India",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQU2NJUWtPcXNKZng2T0Rob1pxZmNNYWlYM2doVnpsMlVHR25JQ08wM0lDOTl6MEpGUlFXZUNsX25kYU53c1E3bjRyWkRUNVgtLV9aMGpWOUdVWGc2anRfZnJ4MndWOUwtQ2p1UkFKUy1uUV93VWlLQXFzbUpGQWtlU3pjenh6TVZ5dG1mTzdEVGczcmRYWFlwMXhPcjVQLVdrTm5oTmllNndjTTl3cjgzdGk5MGd3cnRmMnlXYzA3WE1aaE0?oc=5",
+        "age_h": 3.6
+      },
+      {
         "title": "Cyient DLM (NSEI:CYIENTDLM) Stock Forecast & Analyst Predictions - Simply Wall St",
         "publisher": "Simply Wall St",
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOTBQZ2dPYlpKZTdpemwtZGY1OTNwVEpEMXZ5MFRLRHpsVzdVWWVTQnBkZmJhMldDd3RlYnNDb0NvUXd1dEtxbk9vUDZEQ29NOVcxUzJzUDlqMXZ0TzV3bjJoODNqd2xCWXg3Wlh3ZVltX1JzVlhhMnhjaFhuWGNyeA?oc=5",
-        "age_h": 73.8
-      },
-      {
-        "title": "National Stock Exchange of Ind Share Price - Live NSE Stock Price & Chart - Upstox",
-        "publisher": "Upstox",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YampiQS1ZVEFBaF9PbU1mcGROYjRFQzBtVXY2M1FYY3U0Vm0xSmhrbjFfT1g0NXVuVC1FbDhZUVRNbWdiRUFqaHhOVm16dmxibHBINA?oc=5",
-        "age_h": 70.1
+        "age_h": 75.4
       },
       {
         "title": "Stocks to watch, Dec 28: Axis Bank, YES Bank, BoI, Cyient DLM, Olectra Greentech, WeWork India, Karur Vysya Bank - Upstox",
         "publisher": "Upstox",
         "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQMl9xcGJQbTJ5eklWc3ZLVkNLZUpva3pYd0FQa0I3NzM1d2l4ZHRBZ1F4cFJtbmtqZWFScmpLWXJlTTdvai0tZC02bkxtSUNNaU82SHdGQzB0R2Q2UVVQMjNweFJTZGdfTk1Yb1NMSE4ybTR3TXlDYlUwdmlrcnZ3dnQ2Qm40dFBoc2VqUWtqRExpNHNrdkx4YnVFaFJFOHg0RGJnNWM3YlNJVXBIeFlkOHNld1kwenhWY04yTzVtcUoxblNyckdKaFRXSm45TjdjaHFDTVlvRWR6OHNTVnVjakdEWVVzVmxYeU5BanMyZGRzV0RZSDlRTw?oc=5",
-        "age_h": 78.7
+        "age_h": 80.3
       }
     ],
     "DATAPATTNS.NS": [
@@ -95,13 +63,13 @@
         "title": "Data Patterns India Share Price - Live NSE: DATAPATTNS Stock Price & Chart - Upstox",
         "publisher": "Upstox",
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qNGdLMklPWFRwWEY0bktLRHo3N015b0FRVVhRdXR6MndaMEdydzVBZ01YLU1UY2phcThMSVB1RXNoYTA5VVN1NVRwZDJFTTBFdkp3b2QzbjhsUWVWc0pWRnItTXBPbHk0ME9ZREVlWQ?oc=5",
-        "age_h": 57.3
+        "age_h": 58.9
       },
       {
-        "title": "Data Patterns (India) secures Rs. 148.17 crore order from LRDE - Business Upturn",
-        "publisher": "Business Upturn",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQODdUQ19FUEQzX01Hc3Job18wN3BiQWFtTHVWWURjLUlCeEFxcTJVU3ZFZHVqYm9keVBDZGhYWHVxSXhOZExOUkVmU1N6VmFrOVVXZk10OExkb1U3a3gwY2tQT0FuNUJxdmtxNXBLT0lWclNjcWlWQlRwOUZMclNOdE5xUGlQaGVGV3g4LTBGNDVJbEtZb3Bva1JtcFQ?oc=5",
-        "age_h": 1.9
+        "title": "Data Patterns (NSE:DATAPATTNS): What Is the Rs 148.17 Cr Radar Order From LRDE? - Kalkine India",
+        "publisher": "Kalkine India",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdUFDVU1yVHNNTXlNeEdyT1liVXAzMDVmdGttY2xrUWhVSXdjcTZhQjN1VTc2UUh6V1AtRG1yNWRVZ3JZX2tvVVZFZTJ6Y0ZNS1pHZ24wazViNDdDbm8zUk54T21uaHRrVDd6aE5pYUpRTHRtcWxZMk1VSkVpZk92MXJzWHFuZHZ6QkFVQ2s2bTdTUlRyTzFXendSZHhMZm45QUlPbzVYc3RLZXVqejRlWl8zNENxYzFWOEd2NUh3?oc=5",
+        "age_h": 3.9
       }
     ],
     "DELHIVERY.NS": [
@@ -109,19 +77,7 @@
         "title": "Allcargo Global Ltd Share Price Today,, AGL Share Price NSE, BSE - Business Today",
         "publisher": "Business Today",
         "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BQm9IVzBlNUZFT0M4clp0RHFJZ0htSkJCV0dtcTFMZDhocXF1SjljVWZuNDVrTFJ3Rkg1eVdxeUdnZE1mN0JXNlh2VlFkd1N1RTJTMkdHNTI4MExvQjZ4N1NuR09tUEZrNXRpdzk0RHZ0VnliWXd0d01peWdOVWs?oc=5",
-        "age_h": 15.1
-      },
-      {
-        "title": "Top 10 52-Week Low Shares To Buy In India December 2026 - Samco",
-        "publisher": "Samco",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RSERnMHJOMFZWbERwRE04WjRzYjNoYUxBQVJONTZSNGJsX01zRlhkUlN2ZlE2aEdCcDBRTm8xM09tajQ5Z1lvWlZxWUNEdWVxSFI4NWtURkg0UWNQaXBjVHBhSUtjYUtzWlZOZDFtc2czLXUyTnpoQw?oc=5",
-        "age_h": 26.9
-      },
-      {
-        "title": "Great Eastern Shipping to Acquire Two 4,400-DWT Platform Supply Vessels for Delivery in India by FY30 - Kotak Neo",
-        "publisher": "Kotak Neo",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUTFNYWdLeVVDYVBnNXdJRzh4WEJCQkhaQkNxSk9ZdWlROHM5Yk5hV2ZHV21Ia2c4ZVVlUnNVdi1EUnZvVXQwU1FheTNkWllueVZlekJkeURNS1R6U3Nod2Q2ZHUteGhObTg4M1J1NXF0LUpvd1lqaS1FRGUzXy1tbTFiTWJ4VnJoR0VTQzZwRHhocXZlaC1xMGpDRkNzd0JoVVNpcDhuajhqM3FVWVBPMDU3LUdkTWlkNUtzZnlJVG9VdmgtWk4zRHBkczl6WndLY29pag?oc=5",
-        "age_h": 43.5
+        "age_h": 16.7
       }
     ],
     "EIDPARRY.NS": [
@@ -129,35 +85,33 @@
         "title": "EID Parry Trading Window Closure Q3 FY27 Results - Kalkine India",
         "publisher": "Kalkine India",
         "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWUl6S2lPNDh1dWlFeUNfbTczUVRwZjBXbjJlZEJ0NHRpSWV5enJJR3o4Z0xIYmJ2SFlYMElkME1GaFRaVzdfTmNjWkY2WEQ4VWtOeW93S3lZLXpWcUNtOW85bTh0ZmtkWGQteXJpeXFSd01JX0xoM2hpdXhjc20tVlZudHVoOWpPMjlpZE5UbnNHVkZHaGJLVjVFOHIzamRCUmJjTmthSW9jUQ?oc=5",
-        "age_h": 75.9
+        "age_h": 77.5
+      },
+      {
+        "title": "E.I.D.-Parry Sets Trading Window Closure From January 1, 2027 - TipRanks",
+        "publisher": "TipRanks",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcjNJSjFMRHhNaXdFTjlJeFU5WUtrZDBhRmgzRHRsai1PcXRCY3JDN25qT0JiX1NTbm1ScEFWeFdhQnJvTmNPMUJlVWpIaUpVR0ZwV2liMzQtbTVkbUE5QzYxdHNneWNDUm12TDFvazFKZmcxcE9LQUxxWE9KYU5mTkF5QnE0SFRKc3BIMS1tOTFpRWJrWUV5QUVYRFdnVmdxamhicUg5eXdMY19LZlhYQg?oc=5",
+        "age_h": 73.5
       },
       {
         "title": "9 Best Ethanol Stocks In India For December 2026 - Top Picks For Investors - Samco",
         "publisher": "Samco",
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDME15RTBjdkxxQTE0VUdQQXRpMkU4cDFyQk9XcDFQVGFpZzJpY3diT0kxYVhpOHQySVFHUkZueUxHVGxlM2pMUV9hdlFFbGtuSXJTMGpKd3VpX1RodXlFZFBhZGhvb0tsc1NZR0oxOA?oc=5",
-        "age_h": 98.9
+        "age_h": 100.6
       }
     ],
     "IDFCFIRSTB.NS": [
       {
+        "title": "IDFC FIRST Bank Preferential Issue EGM Vote Result - Kalkine India",
+        "publisher": "Kalkine India",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQjBPZW8wNHEyRWlsVUpQeGZDOXAzNm9hWW94b3otLUxjeVdnU1NxcmJVS29MSWR6TmhpR2h5VXl6WjYtRThPSThvNDBjWVBCYS1Qc3JFc0U0TzRHX3M5RVVrNXhBOFppQUFPb18ycUtlVEtFVVBlck95ZUFYcjE3cEkyMHNLeGNNQU5GSWM0ejlhQUFjcENIUC1HWHBqVjhJcUQ3aHh3UWRmTVpSQVR2c0NIamlvREdFc1lNM0NjR3l0ejdoSXpJUm5fRzF2RmNtV3c?oc=5",
+        "age_h": 118.4
+      },
+      {
         "title": "IDFC FIRST Bank Q3 FY27 Results Date and Trading Window - Kalkine India",
         "publisher": "Kalkine India",
         "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSnJJLTV6SlFRTUVQdXI5cHB1cHZJb3pTNWhLRWdfNDB2SjNidEctYkdLZ28xMUI3Rkg0Q2tVSFZmSDhnMHk1ZUtlRktQN0VUaVNlV191ak5OWDdfNU84WGNhenNoNWtDV3lkU0ZqX2NWZThLTUw0SlRUX2t2MTdaOUUzcDJfM2lpUUZkV0lILU1QUzg5TUFpdDlpLXAzNkZyMXlPN19FVmdHMWZhdXlYakJzZHdCVFU?oc=5",
-        "age_h": 47.0
-      },
-      {
-        "title": "Banking sector stocks today, December 30: South Indian Bank gains 2.26%, IDFC First Bank jumps 1.95%, Utkarsh Small Finance Bank falls 1.25% - Business Upturn",
-        "publisher": "Business Upturn",
-        "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQam5UdU5jYXVhWUkzUlRVMVFGa3FkTG5Kb2Y2WmI0MFdzQlVsWTZnb2dCeDlLck96QV9FUlQ4TWVKU2w0d1A1V1RYNkE1YTI5cGwtc2JTeE9ZcnFGQ2ZmeHBULWlpdllTbEswMXlYazlXbUI5aC1tZzJKdTBKWGZadzdpaDJkc1doLVpYcGNzdzZxcWkwR0N3SFB0UXhzUE90cjFxSVpmVll5a3pYSXBtOENua0FQMVBaSTRFUTFXcEJkYTc1cExualN2QV8zd3BnYUo4VkNuaUV6bjlBVVhpSEV5emZobk1sX3ZEbG1Qcms1aXVnT2gyUXZkSGtuaVhSSk0wTnF2YWNkeHJpOXhB?oc=5",
-        "age_h": 27.9
-      }
-    ],
-    "IEX.NS": [
-      {
-        "title": "National Stock Exchange of Ind Share Price - Live NSE Stock Price & Chart - Upstox",
-        "publisher": "Upstox",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YampiQS1ZVEFBaF9PbU1mcGROYjRFQzBtVXY2M1FYY3U0Vm0xSmhrbjFfT1g0NXVuVC1FbDhZUVRNbWdiRUFqaHhOVm16dmxibHBINA?oc=5",
-        "age_h": 70.1
+        "age_h": 48.7
       }
     ],
     "KAYNES.NS": [
@@ -165,19 +119,13 @@
         "title": "Kaynes Technology Share Price - Upstox",
         "publisher": "Upstox",
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0bkxRSFNXYVhJdEU2UkhaeWFwMG1jMGcxYmNiN21rMGxkellDWTU2QWpSaktvdFh6eGpBSHlmTjdCTTE2ME9wU3JLcGN6YnoxUzFvcXBEdFoyYmpvRmRibG5YUi0tTEZMZGx1YkpVMS1QZw?oc=5",
-        "age_h": 35.2
+        "age_h": 36.9
       },
       {
-        "title": "KRISHNA BUILDSPACE LTD Share Price - Upstox",
-        "publisher": "Upstox",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnQThTYVZCZVE5RnZTQlNYcUlrZG9MTUk0cFk3ZmdpYm04V0h6dFZWMEpjVGRueWs1cGhwSEpPOHVPT0ZXMXM2clQ1TmJJYXlRN25kTXlpQUlCX3VyQXJzT1plZHJkajJVSjdobjRn?oc=5",
-        "age_h": 28.7
-      },
-      {
-        "title": "Kaynes Technology India Share Price today near 52-week low - Univest",
-        "publisher": "Univest",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQTBINjJrQW44ckFYaTZpVGlGY1RLNE9YaDFRNEk3ZFFwRFJrcElpWk14eFBJZkpZZXZqai13MHo2UUVKZUZ6QXpndW5SQ0NyNXktdENFVy0yMEFNSFAwNmZoVy01U18xRlVnZFpERjNZdmd6TXR4dFp1ekV5bGFvQjZ2QmhCS3N6RDBsdDZtVkd1OWFpbld3OGNVM3g?oc=5",
-        "age_h": 46.5
+        "title": "Kaynes Tech shares plunge 10%, extend two-day losses to 14% after exit from F&O ban - Moneycontrol.com",
+        "publisher": "Moneycontrol.com",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdXRCYlNnZzNBazl5VTczWWVuNWdpZkhNXzZNaVQwTWlUUlJDNHFvWkZjOW85MldiODY2ay04dER2eDVmcm5KLWd2SXVLM1pqbkVDVWVjTTdiTW1vamxEMXJ4TlhzQUFPSFN2NkVSblVBb0JRNVVGQ09hc29KM2pNN3JWcDhrajdoQVpyRVFCZjZocXRJb1lmdDFVY3Vxb3lYdFc2N0FBRk5ESDYtNmt0WDFnZzM1akNWMjNueW1mQlVRenEwRlRBd0tYLXdaMnJfVHJodzc2a0NTVlp3aUHSAeMBQVVfeXFMT3B1ai1UM2RuX2pyVVJLNVpmbVh3SVZRSmpfalpQVVRld2NCNmxORUEwYU9iVTlRNWFPWUp0bkVQaDZHWTBzYUJmRjh6MnNDa3RTMDN5bEQwNkN0Z0l3akE4dnpaelQtUzRpQVM5MWxBN3g4clUwQkl6YUJ3dFpmTzN6TkZoQVI3SnRsVVpacmkwOFIwdU1scmZuR0tWdVNGbTFJOExqR0JsMU9Ybmxpdi1hVV9XMTFVOUJya0xDUmYwS3BWc1ZGUXp1a3pIdHNKYlRPZ05ORXN0TUkwaVBOYzlwR3c?oc=5",
+        "age_h": 26.2
       }
     ],
     "OLAELEC.NS": [
@@ -185,19 +133,15 @@
         "title": "Ola Electric Share Price - Live NSE: OLAELEC Stock Price & Chart - Upstox",
         "publisher": "Upstox",
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOU0JTV2UwRHZFbVJLVG1aZk9XSlNxVTViNXoxTGNqSUE3X0IwOXRzdHI1emFxNWQtTkNGOE5RSVRxd1V2RGhFTTBCaWtabVQ4YmRPVFZ2N0NKZ2Y0ZjVaNGk5bWtIbnREb0lvdTdlNEMzQQ?oc=5",
-        "age_h": 31.1
-      },
+        "age_h": 32.8
+      }
+    ],
+    "PARAS.NS": [
       {
-        "title": "Tata Motors CV, Meesho, Ola Electric Mobility among 7 stocks to enter NSE F&O segment from January 27 - CNBC TV18",
-        "publisher": "CNBC TV18",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMDFfbk9lcnhDZ0FZTDliUHMyOHJ6UVdjVG9lakZubXI0cUJPMnlQX21Zb0xCNHY1SzY1ZjFvUVNfNmFWbWtvSnFkMUxZRzlVY3VQdS1pOUU5ZERlVWdqOVZDdlhTcWVUUVVaMVNVekRGcHYxNjZPWklEMVNwZW4xZm5XZjM4SDhSendDNGFkQTcyOXliQjdYMkRjS1JqUnR1dU0wRTJUdHRLOFVrTkdsTjU5STJvUG9GTnAydG1GQVF2VzFoM1JmWTBHZlRtdEw0VUHSAdcBQVVfeXFMUHRsVFhPeFBqOWtJeGxMVTBkdkROb1p0V2k5WVFIUUI3TS1hZ3YyNWxsQ0NjcXNwejJ0Sks3LUx2TEhmT1JYblpqLTQ5T09GMlJVeWdrM2U0WUZkS2JaYmdjYjBoLUx2TjlwMk9yMzdOdDRqRTc4dDM1d1pJTDZvbmp0SnFsMWVqY2xMdDY1VGtfUVh0TnZfQWllLVRMZnRGRkNYcWt0VDhXUzNFcUNNeTJFREs5QWRzU1dyMWdVQ1pWdTNDeTRqblZ0c0FOREFlWDRxdTlJNlk?oc=5",
-        "age_h": 68.6
-      },
-      {
-        "title": "NSE to introduce F&O contracts on seven stocks, including Meesho, Tata Motors CV, from January 27 - ANI News",
-        "publisher": "ANI News",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSWJFdllBT19IZnQtOUlaMFBpelBNSV9QZVZUMnF3TnhhWjR6SXhtOXZfTXZuejJEWXRTdTRfLTI0OFJVOHh5ZzB4RDVIcm12MjJsUmxZNFdha0oyZ3htdWkyODdBZFFmT3VYZmxVajRoTmJHOWFQemNIQUQtdW5rZlB0VXlndjc1dTZrM04yRXRMWjdoQWtyeW9TR1BaMVhlRC1vYmRoWTdGYU1NbHl3R2JiRVEydDdaMUR5WGJOanBiYVpCOUswY2dwWkYzS3NNUTBRRGIzaFlKR1hiREtwQVhB?oc=5",
-        "age_h": 67.4
+        "title": "Paras Healthcare Limited (NSE:PARASHLTH) Approves 500-Bed Varanasi Hospital - Kalkine India",
+        "publisher": "Kalkine India",
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMzJ6UDUxWV9hSjZRNW9QYnRoVVdTZnhreGY2eUV2QkYzNDEwMkNnTWV2VER0MGFyd3VaZXJpeUdYc0JpeVdlRlZkck1KaHZXVEhpVHJRTUQ5MWRkcV9jTE9VWDhxYWs3ZEJzX1M2OUtmbTVxclJNS3dYU1FMZlNBaFZaNUJ2Rl91cXV5VHlyblFLdzc2ZmNKdXBrZXpQNVdUOFRJZUQtbTZvY2xYVDE4TV8tNmxOb2ptNy1XYlp0aXIzclp0RUdqbUdLOWc2VjJ4R3o1T1hKZkFtUHJkZXhrb2pqdEc?oc=5",
+        "age_h": 2.6
       }
     ],
     "PVRINOX.NS": [
@@ -205,19 +149,19 @@
         "title": "PVR INOX (NSE:PVRINOX) Trading Window Closure Q3 FY27 - Kalkine India",
         "publisher": "Kalkine India",
         "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPd25HZGQ4NEtVV3Byc0hrV1BFSFBHMUprcTVOaG1yWUNsWEtzSGNTX0VlRGhUU2prN0Uxa3pYV1NYdWZMSUp6cTRqbm16U3RkTUZ6UnZIejZFMWtoUVJ0MEszM3hRcmlaNkZLZG9yUWUxWFRlNE5zdDhaWWlYek9BcnN2LTYyS2FYNTlNa0ZXMUVfbE5PN1lkVWo0aDR5djVYRF9yUDFqMVZVS19HcWtYZElnU2pnbHBCYkNhSk5WWDhFdw?oc=5",
-        "age_h": 70.8
-      },
-      {
-        "title": "SUNSHINE Share Price Today - SUNSHINE PICTURES LIMITED Stock Price Live NSE/BSE - Univest",
-        "publisher": "Univest",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOajZyZ3BURkFKdzdWa0haeHE5RV9VWmJ3VDNWR0tfZzk0akZaUlB1cS0yZkw3TU5QSmZ0TUY3Mi1hZTNXbzJuTmZWeFBEa3JvOVlqdnNiOFd2V0hucGEwSWdoMmtNMXV6QjhETlNNaDdrZ0JvZ1c3LVplcmFVazV0RWUtclQ?oc=5",
-        "age_h": 70.0
+        "age_h": 72.5
       },
       {
         "title": "PVR INOX (NSE:PVRINOX) Announces Trading Window Closure Starting January 1, 2027: Key Details Explained - Kalkine Media",
         "publisher": "Kalkine Media",
         "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZnVmSm12cVlwSjdKV2Jrb0Z1NWhHTjVIZldIU3pSal80QnFUWXQzRk9PSnI0U1BYR2dSU2dsMDNGT3ZxWUZ0dkJRTldGVE5BbERrOGdEUGxvX2lYREFjdktFYTRVZWQ5MGpzUVhsa29XMTA3M1Jyejk0ZHcxaFR1d1gwZ2tGTDh3MFB4Z3JWWUhFbE5kTVM5Y2JzWmZ2ZWdPRUVWSWd6ckZsZnFOZTJSaVNENU1GYWFmUVYxeUpEWEtlc2dPN1hHZWFWbkpZVWlpOURweE8wUml3UldtV2c?oc=5",
-        "age_h": 70.8
+        "age_h": 72.5
+      },
+      {
+        "title": "PVR INOX IEPF Transfer: Unclaimed Dividend and Shares Notice - Kalkine India",
+        "publisher": "Kalkine India",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMjZlX3JHQmd5RmVUWl9uUDBvNWpmTE5falhJSXZMa1JfWVRzOUpfdFJLdGx5cTBMaGw4NkVkZ3V0Mlh1Q0F0QXBrNkpCZnpFb3dGcENlWUhDS2tSYkZkVS12WF9kd2pTcjdybWVYOGlSQ2l3bzdqelk1Yi1DZWVEcFpLLWpXYS1ES3RyNC1CUzZVU1JEWUF4OUN2S1pqNDBjeUx4SlZGeE9DZEhERDBfS2FQdzQ3U25CblE?oc=5",
+        "age_h": 50.3
       }
     ],
     "RAYMONDLSL.NS": [
@@ -225,13 +169,7 @@
         "title": "Raymond Lifestyle (NSEI:RAYMONDLSL) - Stock Analysis - Simply Wall St",
         "publisher": "Simply Wall St",
         "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNW9LM29abUJ1LWhmcmFJWHR0bU9ZWUVJdXdTRUUyX2NsTTBJbklIdFVNSnJ5U0o5OEdDd19jVWZzdEN4cHdJUzA1cEJTSFJ3U0xock5Cdjc4Ri16alFPb0ljaFdfRXJKV3JScXVGTVpWaXJUOFkwQW9qMXhoZlZkOE1kdXBZV0EyNkhvdGlwN2RNc28?oc=5",
-        "age_h": 73.8
-      },
-      {
-        "title": "Sonaselection India Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-        "publisher": "NDTV Profit",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiU2V6Z2VnUTdOS01zLXBvMG93bldZcndrOHFDRHhERTNYdGtVZUhjN3Z1RGlpUE82OEJMY2JHYVlScnVkZHl5al9fRnFqTkthVWMtczlzUHVEMWdxUk5XQWxSaENhWWt4OEMyU2JzYzN1NVZQUUJuREFXNlNkNjQ?oc=5",
-        "age_h": 19.1
+        "age_h": 75.4
       }
     ],
     "RELIANCE.NS": [
@@ -239,61 +177,53 @@
         "title": "India's 2026 Stock Winners: Pharma Surges 40% While Nifty 50 Faces First Annual Loss in a Decade - BigGo Finance",
         "publisher": "BigGo Finance",
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5QVI0RG1jbUVvVEo4WFhWVWJSU2p5NEQzUGFmOEZuOWd1QWtFOWIxNzdLWUVYek5wLTVLSlVUQUpwMzh4WHFZV1FZQ3J3cUtfQmV2Qk91dkIzd1RhczBkQW0xRVNiSmhSUU1oNnhDSFdpTDByUHc?oc=5",
-        "age_h": 10.4
+        "age_h": 12.0
       },
       {
         "title": "Reliance Industries Share Price - Live NSE: RELIANCE Stock Price & Chart - Upstox",
         "publisher": "Upstox",
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6bHBYSldaWTEwM0pneWlBUVNlVjM0Njl2NFVCNGR3NTlneGlzM3VRa3Zha1RQWXJDRkxjUjR6V0hPTGsyN2FKTmFtak50X0pjUjNtQmhvMmRCTHJnNXdhYzI4c0lKU3hlVnB4cWRNbw?oc=5",
-        "age_h": 52.5
+        "age_h": 50.4
+      },
+      {
+        "title": "Reliance Industries Share Price Prediction for Tomorrow: Key Levels for 31 Dec 2026 - Univest",
+        "publisher": "Univest",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQmtZek9sN0tOdV9kZmMwU2l5Q3JieE5lRjE2ajFlaU44cWtTU3hySm9JX1dlZVZkMGVCR0RmanBUbHc1aGtYSjY0YkhPeHBraDdOWmYyWmpZcmpEZXkxbnNhMWJOWFR5N25SVVRPNVpDeXNXbEUwNF81Q2tteC05Q1lEM0I1dHAxSTEtX3g1S2NjNWQxNWFSUlJsWWxiZw?oc=5",
+        "age_h": 15.3
       }
     ],
     "SPMLINFRA.NS": [
       {
+        "title": "Why is SPML Infra stock rallying today? By Investing.com - Investing.com India",
+        "publisher": "Investing.com India",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWWw4bU01eDJSZjlwTWJfbU1DUmVlYkFpSnF2am5nR3h6ZWQyWEFYTzV3UTFCY2FVVWF1R0VYWW9lYWRRU0xnRmNJX01BNGVuMHB6MUdDOW1mZURiY2RjWWZCdVNza0xYZ2tVMmVfb2RoSjZNWGJlNXBWYUlrOUFRWHFVOHp6TlY4a1dMc1ZMelpHWlhrTXM3dXBCMXpxUlNv?oc=5",
+        "age_h": 52.7
+      },
+      {
         "title": "SPML Infra Bags \u20b9532 Crore Order; Shares Rise 3.64% - HDFC Sky",
         "publisher": "HDFC Sky",
         "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSk4tNFpnMGwwbmRDOGpEbDhpck16ejgtVkVSLUZ3eXZOYXNqVU5rcXdXS2xlaFBGd3g3V2d6VEVDVUYwamVIMUpwcS1La0NFTVJjVkFiR3NMdl9ZVjRVaDZHNU01b0c4WVBrZnpPazhaTEhTWDNHSDdPQ2hJM2N0ZlJEOVZMd1M2Wm93RnFQVFA1S3dGaVByX0lOdEN6SHN5THdHQUxn?oc=5",
-        "age_h": 52.0
+        "age_h": 53.6
       },
       {
         "title": "SPML Infra (NSE:SPMLINFRA): What Is the Rs 532 Crore POWERGRID Order About? - Kalkine India",
         "publisher": "Kalkine India",
         "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUndubVd5QmN4c1kzdmtCRGRUazFILWI3b3NOaWJOOHk5SzhOLW41NVlBRm9XQXpnOU9LTndkZGtkaUNFTWVWU01nRFVZMld2cy1HOEV0LUhlV1JWZTBKRUNvYTY0ZnZ0bzY4QlNsX2w3b19pQlI3RkhlaG5QNm5UUzllSWQ3QkNNYXllNXFLaFVCVHJ3TG1KbFBDb3VGVzA2WGgwVHBqVzRBVVRycXdWeDBCNTFPME4wT2c?oc=5",
-        "age_h": 52.9
-      },
-      {
-        "title": "SPML Infra Wins \u20b9532 Cr Power Grid Substation Order in Gujarat - PSU Connect",
-        "publisher": "PSU Connect",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRVVnU1djMU5TRElDSDRqLVAtRWI4aHEtdF93MHJXOVotT2QxWXl6MDVKWFNzWXNhNC1URmEtWlpVTlpSSFNpNms5RExTbElKWDBMZTh3SG8yNTVhampxVnNjYXpPbjk0dEtyajRVQmNpYkVrTTA2UEFWVS1qUVNSeGJfbTZCa2V5OEZQNGVQcTJYTjQ5Z3Z0VUxtSDJqLWZ6UEhwOQ?oc=5",
-        "age_h": 24.8
+        "age_h": 54.5
       }
     ],
     "TMCV.NS": [
       {
-        "title": "Top 10 Stocks For Intraday Trading In India December 2026 - Samco",
-        "publisher": "Samco",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWEN1RjR5ZW5CVkszN1FLRkpMZW1PXzRUQU5SN1puUnoxX29uS0ExT1J6QjFMMlZCZ0M4ak02WWpuNUJUZEhFZWlxTjE4ZlhuLVgxakhGdkNKR3EzUndrRVRHZmpvSnM0MU5SelhsLXVNWkJsaXdTV2dqcTd2TERsY3VXWFZYSmRMMnU4TDM5WlN6Qnd2bU84ZQ?oc=5",
-        "age_h": 2.9
-      },
-      {
         "title": "Tata Motors Share Price - Live NSE: TMCV Stock Price & Chart - Upstox",
         "publisher": "Upstox",
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ac2Nnb09DcjJJTVp6OU1mREltZ1FHTThpb0dEbUdZSl95dHpvcXpFX3lCZ0RLZjNGUDd5M3BiQVA1SzNab1c2Y3JPbEtFbXpfOC1ncnUxRTdsc2laVURLQjRTSzFFS3R6VEE?oc=5",
-        "age_h": 32.8
+        "age_h": 34.5
       },
       {
-        "title": "Stocks in news: Tata Motors, Ola Electric, IRCTC, Bharat Forge, CreditAccess Grameen, Indian Bank and Cana - The Economic Times",
-        "publisher": "The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxORjdKM2JtMFFPOHFQM2ZsamU3ZFc0STJMVExpSEdPYnYyNGt0T2ZDbldmVzFIQWJqa2hWWTFNUGlXLUhla0NTTlpYa3VKTVBFRk5qYzEwMDVWUW4zS3RVc1NKYVZhM0pGYzF5b1FzYmJsdHhuUkstbEVTSmtpdDJMMjY0OXNuQWFXUEpFTlRjeDJCNUlYclI5bGZ6d3QwNG45X195Yi1XN2pRbEdselIwYWJqM0p2OHg1YWZWR244TVBKejhfZFVnUjJQZkVCYlcwR0owVjZpaThiWWxYNU9palU2NlNGMlExU05IQWk0NEtjLW5PZy1JcWtQZk5uN1ZUNUtYU01UTTVGeDBDNUHSAZMCQVVfeXFMT3l0ZDFIMGo3MWJaQ29TV1ctNkdxMVZxVjJleUNWSHNLT3M3QzVXTTI0MDVURkpDa3gtRk9RemEtQW5QaXpHSE04ekwxcVhyZ3BpLVZBbDI3cU5nZ0NtbWpSekgwMEFEVVp0UWNna282b1MxQml6VEdLaHl0cEVVUEw5ZGQ2ZUQ4VVBncmdBMkM5S2dHTmZjdjk5UFR3cFFqRmRYNXhHQ3FRdUh6Y3FZcXI5WUREYU5TUF9ZR0did0NFcFNfQTZodEtTOW4tSE1iQUtWQ3NPZWZjS3VtTDUwZFZVVkN2RGRFWUtOanlfS3lJcXh0bXllVU5vc1pPbEo2NTdjaUFseDdfUWs2d3JJMjBXRVk?oc=5",
-        "age_h": 57.3
-      }
-    ],
-    "TMPV.NS": [
-      {
-        "title": "Tata Motors Passenger Vehicles TMPV SLTI Scheme 2026 Postal Ballot Results - Kalkine India",
-        "publisher": "Kalkine India",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbGxWMXlkTVZUMjlCd0F2NlVXSnN1aEJLNVZtUUhnckhZWmlDWE9Hem8xNnE1ZTctdVQ5cmFIU3JkOGsxT1hxRkdMYnh3Z0tLbXRacFlRNVowT205OVlTRmJIbGJVVWZILUlPQzVONFo4X3NQbll0V2VsSXdXLW9oYkx6OVlMOWVUN2x0eFd2ZmV0WTd2QnF3NDd2anJhc1E4SkJVeEt2WF9xTFJySTNYeEpBQ1FkcXVWV3VRYTU3eS1YUQ?oc=5",
-        "age_h": 49.0
+        "title": "Ola Electric, Meesho, Welspun Corp, TMCV to enter F&O segment; stocks rally up to 190% in 2026 - Business Today",
+        "publisher": "Business Today",
+        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMVNxTHhNOEhzZWxzcE9TU1RTd0diZXdBN0RRN25oVnBPWjRmMlZUSEh5bFpWaVRKaFZyM0puU1RRZS10b0VGYVQ2QkxtVHFOc200WmFYWnc4TzAxZEZuYlY5X3IwMlZGeE9wU0xkUTVHb3FvR0xjemxfNFV3TFppZHB1S2g2ZlhzblZjMHVZclcybWpObGtERTY0Ukxoamx2ZDZjbUJfYVNCNVkxbGtIWEtNcXFsc2Q5X1JmYWpvNkhHUlFDRk4xWFltU1NFMnpEV2FzMG9PQlJ5OS0zd1dNMzdUREtCNFBSWUZnOHhtdVR3dzdreElVMtIB_gFBVV95cUxQMlN2OWxFUWJJT1BpVURlOE1KUXo2OGxRdUtsVWIwekRHYVZfaGE2YWZrR2pjSXF6Ykc4Y1gwNXpzNzcxNHhQMkQ4d0Z3Z1RkNURwc1dEOUZOck5uVm9pUkZJbWlsTG1mZ3RFTTVtMTh0eFF3TXBrbU03bDlZQVRFdUdBVnVhd3liZUcybEgyYUMySkt3WGFqeG9Za3BUTTNuZXh0Yy1Xa1hqLUJjZy1QajhQYTFkOWpvVzVNOW9CdVZWa3VBbDhhODk1VWtZc0Z5UF9BSktNaGNlaWJRVlBfdTM1LUpqOU5pT0tZX0FZMVFxSnJrYnUtU2RucF9mdw?oc=5",
+        "age_h": 54.7
       }
     ],
     "RECLTD.NS": [
@@ -301,19 +231,19 @@
         "title": "REC Stock Analysis: Market Value, Balance Sheet and Liquidity - Kalkine India",
         "publisher": "Kalkine India",
         "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUEM2T19sVzFpMFZYck05UXllZ3JScVljTTJWY3dWMHNuNkJYSEhJd3preUwzRGIyYkZGR1paQ3hYazZyYVdCNU5BMWxSSW5nUVlDRzhDR2x1X1ZtR0t4QkxVZXFOQU5nb0djQ3NLZ0pKdHhDMVBpMm9ZXy1mWW4yT3lheWo5a2Q0Z1U1MW5VTWNab3A2SDFDVVJCM2hiOERtMTFqWW02a3VRUHlEU2ZnTjZaSnJUM2NGQVhjaGl6bWlqQ3h6NUZ2S2pkeHRsQzQ1a2dYQ3gtdFRBUnpaX0p2NmdXRTdZUFlGZF9BYWVoTWJBZw?oc=5",
-        "age_h": 3.9
+        "age_h": 5.5
       },
       {
-        "title": "10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch | List - Livemint",
-        "publisher": "Livemint",
-        "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPalhqckplV0NobkpfUkU1VFlYZTV5YmpiWUFFSGdoRnNSTjNjTzFPRUYyMzcyQ0RTRGV3NUwzcUNWM0p4eGdDa3c4RjNzWHBMOWhWUHhoY1RMUFpGLW9rVFVnXzhxaW95dUlvMHE4RExlSTIxd0s5Rl9XRjVCWWJUT2QtRTBVWXlUZnl1WVA3RlhKMk15cEFqYmJvQ2I2NWNKdkRobnd4MnpmRmViMjE0cjhDZmZHaU5yc2M4MmJ5TWREelhnR1N0QTA2eWNma090bTV6NUtSNVYzOGNQenZITFlOUFNJV0R1UXJST3BvWThyanRrZWxjeEdwMzNKYWdzT3hWd3Jn0gGLAkFVX3lxTE1hTFRnTWMyaDVSbGpVbUFPeWJ5dE5JWE5NNHBYQWdNcXlOYUhuS2Rpb3QxYzB2YUc4SjBjc1diaU91N2p1WGNhbUVFZnJOd09qcHFoRmdnTHVpMlpOeU82cUVYeEtaX3VzLXFfQTkyR3dZRnVTMGp4aFlyTkViUi1VN2hMX3NvRmY3M2VJTG5Dclk4X0U5UXFwYXdEeklPT01jaTB5TDFBSW5yZXVUZG5TdVg5RnJXWWZfVzdZbTJ5NElOOEgydUM2elFHb0xDN09vcUdnMHoyRFJnbDZEYmNnNW9rWVQ0VVNTMDZUeTFySldFVmxEZEpsRHE5ZkI3Um5KdU8ta0JJWDlvWQ?oc=5",
-        "age_h": 99.7
+        "title": "REC Limited RECLTD Trading Window Closed December 2026 - Kalkine India",
+        "publisher": "Kalkine India",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ1VVVzQ3NzV3RlJ1NUZOanpkQVpDNjVpTzRkVDNEd1ViZ2x4NU02Q3B0cG0xWjJDeXpzcmZwTkZXcjVSUmtJb3lpbDNvZ01CczY4Umt3bm5KLURhMXIza2hycHZuLUZUdFF4OUsyQjRkTGplRFduamVUTVFOSWtabFBPd3RQVnlXeVpGNmh6THlUUnJWVkNtdlpWcGo1VENmWlJrWmdHd2tjTlk0VmFrQlBHN090TWVlVE1FS2Y3NEs?oc=5",
+        "age_h": 1.5
       },
       {
         "title": "REC Limited RECLTD Transfers Four Bikaner Power SPVs - Kalkine India",
         "publisher": "Kalkine India",
         "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbjVZMHctOTBFUXZsb2l1bHU1THU1eUtLZFRuR3VNWTVscmpTTExUOVZGVEcyNjZLVEtIRkl3SjMtamhWSUYwRGVZS0pLWnhtN09rZC1iWEJnc2hlcVZvR1ZOeXlZVUJHRTZvYl91dFlFX1dEWUdZLUQxaU9CQVFwbUtlMGZUUFc0S0RKem9nMUxwSmR5MzY1Y2szOXRZY18xb0xjWFpHZTRSTnAzRTd2LVlDTjZDMnR6N0FVbEo3aVU?oc=5",
-        "age_h": 21.6
+        "age_h": 23.3
       }
     ],
     "SHAKTIPUMP.NS": [
@@ -321,27 +251,15 @@
         "title": "Shakti Pumps SHAKTIPUMP Trading Window Closure Q3 FY27 - Kalkine India",
         "publisher": "Kalkine India",
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNajdjRkEyVHlmSFdWOWxPc21rRkVoVGJETV9VVHFuTkRoQklOYWRDQ3RFcTljbC1aNlVaVFhUSmxSM2xxa2lQVnBBZzc5cFVBQ1ZPRzNhMl9RYXk0MDF1VjhSVU54SVdrOW5HWmNTcGM2bmpxT3NRbUdiQ3pnSTB3TE4wbHJWVzhpMktKdW0zRnNMTy1XWXhWMllJcWI5cmtZTWg5Qkl2aXRyN0VVaEJkcw?oc=5",
-        "age_h": 75.2
+        "age_h": 76.8
       }
     ],
     "TATACAP.NS": [
       {
-        "title": "Stalled shareholder meet casts uncertainty over key decisions at India's Tata Sons - Reuters",
-        "publisher": "Reuters",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdEJ1cmpoMk4teEtyTEdsdlJ3Ql94TzZFUVZoWnF4UFRaYUZPQnlDRm9Yd092OElGVGQyMmJFaGJFV2VVdEdQc0EtaGdVSElsQjFGU21GVy1BNHpiR1UzX1Y1djkxR2dXLVJ2SXo3cFlMZjkxWllWdFlqNlVzUjJYUzhzYmZEb0dMY2ptSXpiVUpDNVp2TUZKLWFyWW11UUV3cjdSeHlJS2ZmM3pGamVDZFBkTVlpbTVoZ2hZMEQ2c1BrRlpa?oc=5",
-        "age_h": 47.6
-      },
-      {
-        "title": "Tata Capital allots Rs 900 crore of 8.88% secured NCDs privately - Multibagg AI",
-        "publisher": "Multibagg AI",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSnhhVEtqbTZmTlpBRW1xSlNXRW5rRXBIVGNONnNEamNlaGw1TFEzSkUxUDFiX0hxaE1ieWFCUkpycFVUUXcwaTNHSWpxcmw0UE5BTGVPcm1hemFXT0ZMVWtRYkRlMTk3Z0tGSjU0c2pfOVJWbnZHVTIzam9HNEtydHhfaE9zVkV6MEFJTW5ReTg5RGdpS04xbWZB?oc=5",
-        "age_h": 22.5
-      },
-      {
         "title": "Tata Capital NCD Allotment Rs 600 Crore December 2026 - Kalkine India",
         "publisher": "Kalkine India",
         "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWjQ0bjVDRG1fOVZhd3dKT2VoQlBRTUV4ajVXZ0hlX0MwYWRmcUxPdlJqLUdlSmhHUTYwV2xxZThpekQ3YUZ2U3NOQ0ZsWUxnaGxZZDBrZUM2Y2o0WWREWnp0UjRYRkFqN3hPcjBSalhDdkloaVdzT2p1OVlQZVZrdzNZTG1zZ3pRamxidE9WeUhlY1JHbDlMQTdxVUtfNUdVMVFJbVFUT0Ntemh1djQxaG5GcF83MF9w?oc=5",
-        "age_h": 23.1
+        "age_h": 24.7
       }
     ],
     "BANDHANBNK.NS": [
@@ -349,39 +267,35 @@
         "title": "Bandhan Bank Share Price - Live NSE: BANDHANBNK Stock Price & Chart - Upstox",
         "publisher": "Upstox",
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96SXRuekpzdllWZzJjQjliS0Z5TUQwZUdGM1hYX0JWc1BDN0tYcHkxN0FCQ3cza3YxSEh3aDFOZ2FSZkcwU0djNU9reG5BSTk3cDVtU3NEeUpkZmdrUmw3ejFTNEpON1drNnpn?oc=5",
-        "age_h": 31.0
+        "age_h": 2.9
       },
       {
         "title": "Bandhan Bank BANDHANBNK Trading Window Closure Jan 2027 - Kalkine India",
         "publisher": "Kalkine India",
         "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbzNycEFsYzRTMkcyUEUtaXdtMHpRd0xGOU95Rl9ycGR6TFRUbVBjejlrY2swRTZNaGNHLU5NUDd0ME5NMHhmNVdZbEtqS0laSVlMb0c3bHM4M0FLUzY0NG1QckpQcnk4b1lTT1VRcmRQUHE5MExScjFBNERQVTF4bmVLWnNDSV8xUWpuX1dlTmhyeTJHbUFLcUV5eTdmdGJCM05zdjVSWExoUnlnLS1PRW9VSHdJc1pzS2Q5NGRVa0xobnBXZTY3UFA4bw?oc=5",
-        "age_h": 68.3
-      },
-      {
-        "title": "CreditAccess Grameen, Bandhan Bank, Info Edge shares under pressure after flagging cybersecurity... - Moneycontrol.com",
-        "publisher": "Moneycontrol.com",
-        "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNbnUya0F5VzItYXNRUFRaZXZHX1lKZkpWTm5ZUjluNjN2aEdfcUpMaklfZ285X214dDJUWnBkaTBBZ0YtQVY1YVlKcjBZTk9EanU0QXlkM2VyMGs0MVVNbUZKVU1aLTBwYVAtRUNQUzNaTi1WdGNHS21ZeklhY3JINGg5RFk2Z0xaOEJBQ2RxVTd3bWhCYml3YXI3cjBxU0E5anRkN0xwM1RhRXlEUEwtMmo2OU91TFNNNVU4RGQwRFdoNC1Xd1U0QzhQLThrU3hVb1U4dkVVSWZqczVMaVRZY2pNdU9HX0JBMElHUkN6ZjduZTBIa2Nld0JtVVlkemtLNk83OHBHQmNTeUd6TmRpN25HWk5FcDE3c2dlcHpVNlE2d9IBpwJBVV95cUxOMHN0cG1yVk4waDFMVi12RWJsdXRLVHZueUpnbTNxTXNId2FHdUJEeVp3bVZfR3NOUEwtVmFrUlJLRldEeWJIazJ0SWtucVJyZGxXaVZUclE3OGRKWVc1ei1hMzNleGwxSmFKOVBFRzFtOXpSRmtma0Y4eXJkT09UdzY2Ty1zV1E3bVV5MmlOSkhQX2k4MXlJejNFaW5oQVBKRHJ2a3p6MmExYlFUUmp4dFo2VXFFRzlHN2d5TVplMVB4WUJKQTlocGNSUWRwNkNidlBsaHFFRXVHT3J2cTh2ZGFLM2hMbURwMC0yc0lkUkpjVjlPWXdNdGlNWHlsSFhZc1RmdDZVemI3NmFwTWRVbUItNGYxNDhzVWdrUDRxZTZfbms0VG13?oc=5",
-        "age_h": 52.3
+        "age_h": 69.9
       }
     ],
     "TEJASNET.NS": [
       {
-        "title": "Tejas Networks shares surge 6% after signing 4G telecom equipment supply deal with international customer - The Economic Times",
-        "publisher": "The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNdTAyVWtNbVFRMmczRUtRcWxRdmtOWDMyZjJRVHc0NzJMYUJvTFFWN2p4dGlvM3Rhczg0dDRFZk5JREE0dFAxekdINVRoUW5vUFBIYV9Ya25PbUdCM2Q4TTNNSkZIMUMtd3BPMFFYX2xYUEdDSzRnUHFKUlE4SGpDMGRhRjdHNm5IQlRVdVczOVBSV2dxNUJUZGhMYm9YeHhyVlBrWlViWWVYMXdNbnIwTTJ5RnVJTk51WmhvNVRBcGV6M0I4UlFISTVTLUV6NXIzY3h6Q3ZtaTdjbjNoV1hyYzdKSzJKdk1STGZNSG9DdHUxNDNkNmx1cWhDZDlyd1dUU1NLOWVqckdsQdIBjwJBVV95cUxOV0V2VnpkWW9wdEE5Ti1UV08tZDVYNkxDU3NqWGhuUFZrQ2hxU0FfMlZ3NmhMWWptUmVYTFFCMkMwRHlPTlQydG1ONzNPS0h0MWFQSkdIbDBvbHdCUmdUTnk2aXRUVTRUUWE3aVNoMHVoVW1QWG41UXAwbDJSLWJ6M2dwcEdkY3dweW5IM0F4dHlRbkFfT0xkeXJzc1g0cDZYMXB0U2ZQTWk4djYySDBBckZwM055c0VFeTlXSGdVNGRGeDU5cVVUazM5TVdaR0RUSGg0Q2kxRXpWT3R3RmpmbnlUOEZNVVBFWDcxMG9ZakN3VUlBWjUzSFgtVXhQY2FuRGNwbmlydnRQSzBsR1Vj?oc=5",
-        "age_h": 3.0
+        "title": "TEJASNET Share Price Today - Tejas Networks on NSE/BSE - scanx.trade",
+        "publisher": "scanx.trade",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIWjVxR21MaGxQUkJnQkw5T2s5SC1CaTQ1UGhmR2g5YkdFdTEweFhqcm1mM0FZbWJXWGpiSTE5X3pYbk5ySWJmcFZ1R2hqRmZHanB2Qy05MlFVZw?oc=5",
+        "age_h": 38.9
       },
       {
-        "title": "Tejas Networks shares jump 7% as firm partners with Pratap Technocrats for BharatNet Phase III - Upstox",
-        "publisher": "Upstox",
-        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTmFfTWNKa0c5aWlldGtKYjRVV0syaW9kVTJzRE1IU0U5MU04RmdPYXRoMEZKQ080cV80MmFkV19MTXdQbTdHQk9tbnFTM1dfSWI3ZnItT3p1UXNZUUpBWnV5Wks5OWhwSUw4NkVMTGFYMGVsOGVxWFRWYS1oN01MU2Y0WFNyVDNiV3pqTGRzOGNYbjI4XzhhYXhmTFczYXFOUHluR0UxenZkQ21uYjdoeGo4NVFfeFppR01WYmFiTGZ5R1QxWjBKaC1tQXBkeTNiaThpZm9kWVlvNU1jdVRXekhJSXBQWGll?oc=5",
-        "age_h": 71.9
-      },
+        "title": "Tejas Networks TEJASNET BharatNet Phase III Router Partnership - Kalkine India",
+        "publisher": "Kalkine India",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb2w4eGZBUVFoQkJPSDliLUJRcERRN1dHT2k1aUdoNXJCeDlQMHp0R0VVN25xQUlXdFRBX2plT1hyTWVPUmlvNFpHUjFiaXY0MnJmUld0YmtsZE9KemJ5dDNfSUdaVzlXWXhER2hld21jWG5uSjR1dl9sYXFrWHNKQmh0UlhIS1BueHlNNWtIVFRLMWZaRWl2dDRXSUVjb0FENkRTOG9DV1p3UFhIZjdjZlZKUkcwRzFpMF8wZlZ4TEExRXc?oc=5",
+        "age_h": 73.8
+      }
+    ],
+    "CONTROLPR.NS": [
       {
-        "title": "Tejas Networks and Pratap Technocrats partner to deliver three BharatNet Phase III router packages | EquityBulls - Howl.Link",
-        "publisher": "Howl.Link",
-        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE40SUQtRXJodF9GLVhBenZyQW83bkJiWnJVM0RYMG50QV9seTJ6bWVXY293WU9KWXI3ajhV?oc=5",
-        "age_h": 44.9
+        "title": "Control Print NSE:CONTROLPR Trading Window Closure Jan 2027 - Kalkine India",
+        "publisher": "Kalkine India",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdnJZOWh6aE5MQTNMa1lSQndoczVlWi1mNEJUQXdiS2M2ZHBXaV9wNU90WWRNNEZiT2lrblJGX29FM3ZuSjN5WDg4c3RUd2FMd2l2c0JFSkJkanRkRDRHTEk2bUZTOGV3Yl9mYVlmU0U3SE80X1g2N2dwZlZyQU9VNkRLRURDRVp2RVZ4VlAweGNfSVhJT1d4cjg0Z01jd3BET1RyLVNIS1luZ0hSMkM5M1c1ODE0Qml1Q3FzOGo0Y2tMTGprZ25vZg?oc=5",
+        "age_h": 72.4
       }
     ],
     "MOSCHIP.NS": [
@@ -389,107 +303,107 @@
         "title": "MosChip Technologies (NSEI:MOSCHIP) - Stock Analysis - Simply Wall St",
         "publisher": "Simply Wall St",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeWE4Rl9rWUM3b1BqZldBVFE4bXJ3Rkoxd2ExYzhyT2lzTWllTlhfcVhmVW9FU3llQzRUYmdNUmN2ZnFRSzUzeE1tODAxU2EyTFR6ZEdWYWJSVnBMTG5QMkZ6ZURSZ1IwbUdTTHg0QmFaSWZVM3pIUi1jWU9sMUxQMk1lbzAwVU0?oc=5",
-        "age_h": 73.8
+        "age_h": 75.4
       },
       {
         "title": "MosChip Technologies MOSCHIP Trading Window Closure Dec 2026 - Kalkine India",
         "publisher": "Kalkine India",
         "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbjlFRUZDaUhFY0VSRHdMbGJKMGlZU1lrV2gwX1dLeHQ5aHZoT2NOZ0MtclBWUy1yWEJHMEtqakszZV9zTW9nTElpMmdDMXJHZDVCdVZzZGhwd01IWWFOU1FVYVJUYmJkVWhKckM5Y2I4NHZobTE4V213M2htajRkXzNJcjZLRHM3a25xLWFQOGxBUWdtQjIxcF9wX2t5MzRLOHRKLVhjSGxrRURYSmZUOG9iRjY4ZXFCQmc?oc=5",
-        "age_h": 68.7
+        "age_h": 70.3
       },
       {
         "title": "Top 6 Semiconductor Stocks In India To Invest In December 2026 - Samco",
         "publisher": "Samco",
         "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xOFhuZnFYcWNxdFVkbTdpbDdGSWtwcDVBSTZBbWpFYWdZVHBDVFRXOWtFb25GMnJwUjc3aFN3djc3TWNad190YzctNFpwR2FqMkFaU2F1c1hiZ1piR2h3cUNFNGZMM20xVGtOM3ZqVGVudElTRzM0?oc=5",
-        "age_h": 50.9
+        "age_h": 52.6
       }
     ]
   },
   "momentum_news": {
     "POLYCAB.NS": [
       {
+        "title": "Why Hindustan Copper, Polycab India, KEI Industries shares are rising today? Explained - Livemint",
+        "publisher": "Livemint",
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOM0ttU0dEVXN1TnFQUFVqT0lqaHJPVkpic0tCS2g1Z0h5NmFlRW9LZ0NFeXpnVEUzamxabUd0WGVUWEdsamp0TXJ3V3Zyc1duLWZNd182QllsczZaWGRwckRnN2pyZk9QRGs4WGoyVjFZWkN3aktVRXphcDZ5WDRUYkVKY05iZkIyS0ZEYURlVk40cHBacEwwRWpyUTdFSnN4bFBNamREZ1hLUVZWTU5CUHdfeU9OLVBfOXVIN0ZiM3ZEZVlsV3FVREc2MEdlVEQxZlE4Q3dFSXJNYWdiOUQxeFg3ajduaHha0gHuAUFVX3lxTE45S0kxSVZ3TGxSZ2pWanU2NWo0Y1QydkFqWHlYd3ViSE5Dc1NMS0I3d25KM2ZMenlYRW9xa3FTeVZkUERTY29XZlhzaDNFTzJsRkFkN2FLU1hsbFpkTmtLRHVBdngyMVMxUy1saWVMdUJ4LVRiZHFDMDJ4a1ZKUkE3ejBaaWlqcWRzLWRDUWVQQ2tYNDhkbHJLYzR1RmduaHllYzJpano1YWZTTHhHdWYwX1Q0eUhmMVY3Z2R0UkJnbVZJcHdkNHRSWVppMEF3QXhJUG5rdGt1aUFsemVoWFBKNmFtNVU2QnZYM3dibFE?oc=5",
+        "age_h": 4.6
+      },
+      {
         "title": "Market News: Share Market Today, NIFTY, BSE/NSE LIVE, Sensex Today, Latest Share Market News Live Updates - Livemint",
         "publisher": "Livemint",
         "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA2eURra0RNN0hZR0ZxYmMxV00ycGZkVS14M1JaTGFnc2lGeVdLS3NUaDQ0Q0pKSkpLbDcwMUhQN1lwcHJNbmc?oc=5",
-        "age_h": 49.8
-      },
-      {
-        "title": "Laser Power & Infra Ltd (LASERPOWER) Share Price - Business Today",
-        "publisher": "Business Today",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSlFTaGgxd29JS1hnbC02QWUyVkV1azhVUTRRZk52Y1h3Z0NRYU41WDhtYTg0M256bHF6QndKQU1VekVKbXN2ZTJlTnFFTVdfejBERXJueXFzQW11MG03OHNkVGY0S0J3MUNVV2xxZmUwc2g0SUltRzdlNXBSb1FhN2ZlWVhPQ3NKci03VFNXTzY?oc=5",
-        "age_h": 17.4
-      }
-    ],
-    "IRFC.NS": [
-      {
-        "title": "IFCI Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-        "publisher": "NDTV Profit",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vaXVsbzE3STA4YVZvYkx4T3Vwci1tSVJHWlhmUnhaZE1CblYyVzRFNnZEdld3OWdLdTNobWdYSjNUZV8xN09aazYxOGlPaUNTWW92dUtSUWlySzJ0UllaWU9SVVFRZTJucE9B?oc=5",
-        "age_h": 73.8
+        "age_h": 75.4
       }
     ],
     "RVNL.NS": [
       {
-        "title": "RVNL Share Price - Upstox",
-        "publisher": "Upstox",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oTno4WHlIMjNCMXlhcElJc0U0dkVSNk1mVm5zWEk4Ym42eGtLd21IR05WdGNuWjFiMFNYTm9VLXBsZjRnbGRBYm1xNzJUeDRSaDB1MFM4dEdqSnhXTTRSWHpmRjl3NkNpaWp1MVlBamg?oc=5",
-        "age_h": 23.4
-      },
-      {
         "title": "RVNL Share Price Today - Rail Vikas Nigam on NSE/BSE - scanx.trade",
         "publisher": "scanx.trade",
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rZkdGNXlUQUJCV2t3VTJhQ2d6U0l0aDZfQXNlcTdpRWlsdmRwcUFVXzQ3QTR2MGhwNUNfcWczdDE1TVNhWXJmRHJCUTc2b2dJYks1dnF5blM3STlW?oc=5",
-        "age_h": 36.6
+        "age_h": 38.2
+      },
+      {
+        "title": "RVNL Share Price - Upstox",
+        "publisher": "Upstox",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oTno4WHlIMjNCMXlhcElJc0U0dkVSNk1mVm5zWEk4Ym42eGtLd21IR05WdGNuWjFiMFNYTm9VLXBsZjRnbGRBYm1xNzJUeDRSaDB1MFM4dEdqSnhXTTRSWHpmRjl3NkNpaWp1MVlBamg?oc=5",
+        "age_h": 25.0
+      }
+    ],
+    "RAILTEL.NS": [
+      {
+        "title": "RailTel Corporation of India (NSEI:RAILTEL) - Stock Analysis - Simply Wall St",
+        "publisher": "Simply Wall St",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV1hKUHpmUkt4U2RGMlg3WHYtMUFEcWtldmV1VF9EVHd6aUc4RWFFbTUyTlNwaGFWS2JFdzRGMTgtMjNYZkl3aElnMGRObkMxZVdMOU4wa2hna1l6LXp1OEJXV3JSX29zbVczczROX19ISlNRNXN1bklWc1NJZmZJUktaTzJRcHZjX2oxajkzdFk?oc=5",
+        "age_h": 75.4
+      },
+      {
+        "title": "RailTel (NSE:RAILTEL): Why Has the Trading Window Been Shut from January 1, 2027? - Kalkine India",
+        "publisher": "Kalkine India",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbExERlhiNU51Zy1mM1BnOVZRcVQwMFhhWFRadXE0WGd3WEZ0N2llTmw0YXhtV1hqUWdfZnloV0xGdVFWejZNM1RjS2J5dnRvdHpUYzlsVjctMWNwWVdLaTJ4dk5CMklfWXhWejBXVG13cldvQzB0S2s0ZnZjQzFlWFR6NjNadktkUVliS3BVcGVnZVlLUDdSeG9wRkZFd25JZThfNnhEcWdLTzIyaDdqUDVQdWFnMTBjRHJaX200Yng?oc=5",
+        "age_h": 71.3
       }
     ],
     "ADANIGREEN.NS": [
       {
-        "title": "Adani Power Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-        "publisher": "NDTV Profit",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VWVJkSWVuVVlRUWpVQlVUN1haRnNLZ2puZUtJeFNDY1o4V1ZqRmh4ZC1YX1VySW12T29vN1NkV2Uzb1E5TlN1cG5vcnJHRnYyOVZ5SWNUb09pemwtbGItbFFEaU5Vc09razlrX0NvclNXNVNlN1dN?oc=5",
-        "age_h": 73.8
-      },
-      {
         "title": "Adani Green Energy Trading Window Closure January 2027 - Kalkine India",
         "publisher": "Kalkine India",
         "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTmJ5aFJqUVJWdHE0MHFhZHNPUzBHaFpQbzJlcVRvdjFPcTdGMFdsenZObWtYTzhIcmNzYzlRWWFLUWNKSDdkTGJRbWZ1Q0J5V2FKV0ItV3AwNGdITjhWb2hJdG5nanE1ejhkclM5cFhIMl9nM09wX29RRmRLQ0N5WWRlaXBaYXRuWlFpc1p2MGswU1lpVm1GVGpGMUgwelZWeloxY202ZWFtQ3FvUmpwOXd2NFNubnBrb2ZRYW42Zl9uQnhYYllXdWdyMG1nY0ZP?oc=5",
-        "age_h": 49.4
+        "age_h": 51.0
+      }
+    ],
+    "TATAPOWER.NS": [
+      {
+        "title": "Tata Power Share Price - Live NSE: TATAPOWER Stock Price & Chart - Upstox",
+        "publisher": "Upstox",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UVUN0OGR1YVBaQW9KZGJRS25XcElwWU01Z3lqRUdOM2ZlOUx2d3RONV9NRW9GN2RWaWQyRktSdlBtSzgySUdFNDlUelQ4UUJmUjZzSGpObTNjeVVnUDZSSjJBVEtnVzg?oc=5",
+        "age_h": 37.9
+      },
+      {
+        "title": "Tata Power Physical Share Transfer Window Extended Dec 2026 - Kalkine India",
+        "publisher": "Kalkine India",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQX1ItNlFfcldubFNPbkhrOE1LVUxPOGNMQ1dfclZYSWJDTzBIenRtaFU3VGplX1NKX3hwT3pDTU5FdDU3aExWaWJSamFxbWlDMVJSaHNMU3k5NHJsVWgwc0xFQ1RRb2swNVBTWUE2c2pTUEMyM0xUb2JtQ3dqcGdyQ0NKcmtRTG9WdnpaMGo4VUZqRTlWc193Yi1qbDdhcWJ0eHN5LTZ3VXo5RUptUlJkYUdTX0R1ZFo2cmpfUmlINklpVnF0cEpzY293UXRYejN0eVl5MHFn?oc=5",
+        "age_h": 52.0
       }
     ],
     "NYKAA.NS": [
       {
-        "title": "FSN E-Commerce Ventures Stock: Price Action, Debt and Cash Readings - Kalkine India",
-        "publisher": "Kalkine India",
-        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOd0F6Sl9TYmxlZXIwQjJJbnhGYVFTdmxHVEVKcU5WQWJQMU80MzQzTzlEcmpJUzdOdWtxTndybTJWbHRBLWVCaHNVRXEzd0JOWE5SWnk4bjRLR0oxUFV5Tk1FN3FNVkZEejlvbmFrQXMyRFhaU0RhVklZcWZuLUUtX01RR2NEYXR2TE9KRzhNanM4VWxON1ZYdC1odUp5S0Z3d1VsaDlBdnJWczhZRG1BMkdaMU9lbFJUQV94bnRxTUZyUWdpNmxyQkxuYl83TUdnZnM3S29LQmRCamt5amNDVGdsMWp0dS1JVVlHd1RrNA?oc=5",
-        "age_h": 3.8
+        "title": "Trade Spotlight: How should you trade Nykaa, Hitachi Energy, Gabriel India, Solar Industries, Gujarat... - Moneycontrol.com",
+        "publisher": "Moneycontrol.com",
+        "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNZTZyLThDMWZQUHA4ZnBZQlU3VG8zR01STjRpNmNjNEtyaE80S3kxUmhia2hEazRoTzJmRWx2VDhuNFFqWUxNU28zbVliRVV2VVIzMmF0MlVjelBQR0M3VnB0blNaNDRGYWR6Q19KWURQM2F6and3NW9uQkt5N1Juc1lBQWw1NE11RHpxa3NEMnBERW1IYmlCbkhRRm52bjV5YUpJX2hRWE9DSHQ1bnc3bU1wbVA3UFRzc2p5NUdSZndjODRjOTZvSlc4bFhKVnlsZVhLX0hMOUwxWC1OaU9VdUtGaS1zMGJZMFduZ0ZXcWV6emdVenduQ3c3RkNBOHh3Zjdjb1dRYi1haTRKSnAtSGJCdGF2SmxFLW9yeGt3OGFUc1FhaC05M0EwTdIBsAJBVV95cUxONmVSazVaWjNuTXcyYVdmd3BLYTNYV2RuYUVTdDRrTTNTd1Z1bG0yUFJuc1Uwak9ZbUJUdVVfdVlnNlk4MXFTVFVRanJPR0c2bnJhdFhWSVhuR0NNcl9jY1JjdEZxS0M5YW1kakpOazdqdU1mMFFKUllaWEhwY0lXNzNURWxEbi01Y3Y5bzh1dVFNdUxyYmdrMVdwaDlZLW1zZGJGd2FtQmpiRUZ4OFdvajI0bDNTaWJGOHZHLWIwMVBabXFCbmpfSk9wb0xyUVFHUm5NRm1XQm56ZU91clNhQWI1bnBRcWlrZkFZaHAwM2dHX1ZxMUxEZldkRHNDQ2VqcEdOVkxwRkQ0UmhfcmlCR2tVUWY1ZFkyb2k5WGJIWU5qWEJENW9JUUZVRzk4NnB6?oc=5",
+        "age_h": 8.2
       }
     ],
     "SUPREMEIND.NS": [
       {
-        "title": "Jindal Supreme (India) Ltd. Share Price Live Today - CNBC TV18",
-        "publisher": "CNBC TV18",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb1R0SmhXdDA1dE04SXEzSXZCRFR1eTFxMFpHQ2VSdFRwUmc0UGFJVG9fS1hxTGswaXBLalN4bGI2NmFMTlBaTVgxajBya1B4bnl3TDBKZnBkaU9kRmlWS0VDWUhyYUxWZmt2WTlYbTk5LVpFeWxkVmZhcERsblNHSHM5WUFnU0Rtc0s4?oc=5",
-        "age_h": 23.4
+        "title": "Supreme Industries Trading Window Closure Q3 FY27 - Kalkine India",
+        "publisher": "Kalkine India",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaEFqSUlDSVZVdThBVFZXcURELURBV1FnazhHZ2poN09sRW1yTTZ4V013eHU0WktKVVZhWkpLTXdzS1I0OW40N1pBeElhWXltSzg2UG5adTEtOFV2dkt5cDRSS3RGUWhTU21MODNNSUU0S212dWR3NnM5Uk1aTUkwN0RkeEhTNGxTWW1BUzZybENmQmdZWi1jNDlzeFVEOE5BY1pCaGtaYk5xSUwyNnRqLWxCVXRELUtK?oc=5",
+        "age_h": 52.3
       },
       {
-        "title": "Jai Corp Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-        "publisher": "NDTV Profit",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzOWUtVmVENGNYdWxSS2FRMEdHcmN6b2p3bDQ5VUloN1FtTHdaR0U5T2dRTDRsS3pJLWN5TFNNLWhabXNsOHcycm5HR3pIdHhCWDdvOGVLTnRyWngyTXRaS19qMFpnVWNWQ1pNYS1NbXZmSUszV0RWSw?oc=5",
-        "age_h": 73.8
-      }
-    ],
-    "MAPMYINDIA.NS": [
-      {
-        "title": "C.E. Info Systems Ltd. Share Price Today - C.E. Info Systems Ltd. Stock Price Live NSE/BSE - CNBC TV18",
-        "publisher": "CNBC TV18",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYW9EbWxWTm01aVgySVh1QVdjSy1QWTZKNXY0NFhOVi1BVTd0anczNFZaS0VzSmNRcjl4b3NZVEg5NjJzX1dCYlFDRFNTZ0F3VWtSQ2J2cXJ6aDREa3gwX0M0VVYyYXZmSzhBMnE5UjA4OHJZX2hzOWhtMWtNc2l1bnhHUGE?oc=5",
-        "age_h": 3.7
-      },
-      {
-        "title": "FUJIYAMA POWER SYSTEMS L Share Price - Upstox",
-        "publisher": "Upstox",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzV3hLcGplaUhIbnFUcXU1VUhiU1U0TFFxbjVRUEFra0VyN2JadFd0bGpiWk5nd2JVdG5OYjNBYVJFMjdCZ0UxTEdaY25sY3lvNHRuYkE1LVo0VFN6T2cta2dLS01wT05EZVhYcXFTbmM?oc=5",
-        "age_h": 28.0
+        "title": "Supreme Industries Share Price: Near 52-Week Low Analysis - Univest",
+        "publisher": "Univest",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSk5EX0lSZFJ4MFgwanRFZ0hadWw4THotR1hDZVYtcE5uMDlSUHNSUkU3NGl6Qld0WmVqN1BjVm5TVzE2aDh0T0w2WS1kNXc2TFU5WDhUbFB0UWhDM0gtMHhkcVBNR0d0Y1VNQXd2SjlIZ3p2RW5ORDZwRGhlQjFOcWFuWW5OcmhlMVdPZ3U4TVkyZm9MS0E?oc=5",
+        "age_h": 65.2
       }
     ],
     "TANLA.NS": [
@@ -497,58 +411,58 @@
         "title": "Tanla Platforms Ltd. - Moneycontrol.com",
         "publisher": "Moneycontrol.com",
         "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLWgzSnByT3d0ZUg5N1lWaDBlSmJNVjZwdXVQaENVcWZvdVg3a2VDVWNXUnFYTnVISW9Lak5MSjRoV2ZpdGVTNkxfSGMxYmVpUS1YeUxJYmYyVXpsQ2RPNDNCQzFxWHZ6UEVLUTgtR0dFUjFFaWkwLWh4bDNRQjFFbUtLZVpPd3ZLWmxLN2NtemdQNW5zZWN3Z2hJRmJaUU5VTFk4?oc=5",
-        "age_h": 2.0
+        "age_h": 3.6
       },
       {
         "title": "Tanla Platforms NSE:TANLA RBI SMS Alert Rule Impact 2027 - Kalkine India",
         "publisher": "Kalkine India",
         "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON3hqZ3Z0NUVQeXpJS3pVMnN4S0E3MWV4YnM1NEVlcHdPRG5yZFhRS0xaV09UOV9IZFdaNTdjVzFPQVM1RnVnR1ZqY2NHVUJJZS1lQ3ZCMmVLQm1zY2RCWDV0QnBpaWFhN3k4WFEySG9qTnpNdFhQejh4clFnRVFqZE51cjhySnk2TXg0dUs3Zk5zdXJ6TF9vQkZvdjZkeDlZUEpzcjNRaTBIX3F6NFRaSEl2bGV1c0x6RlFLTg?oc=5",
-        "age_h": 21.7
+        "age_h": 23.3
       }
     ]
   },
   "market_headlines": [
     {
       "source": "Livemint",
-      "title": "Sagar Defence shares fall over 10% from listing price | Should you stay invested or sell? Expert views",
-      "link": "https://www.livemint.com/market/stock-market-news/sagar-defence-shares-fall-over-10-from-listing-price-should-you-stay-invested-or-sell-expert-views-11798708251159.html",
-      "summary": "Sagar Defence Engineering shares continued to face selling pressure on Thursday, December 31, falling further after making a weak debut on the stock exchanges a day earlier.",
+      "title": "Nifty 50 prediction for tomorrow: Decade-long winning streak ends in 2026; can bulls reclaim 25,500 on 1st January 2027?",
+      "link": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-by-experts-1st-january-2027-11798714386767.html",
+      "summary": "Nifty prediction for tomorrow: Nifty 50 snapped its decade-long winning streak in 2026 despite a sharp recovery on the last trading day. Can the bulls take the index past 25,500 in the first session o",
       "age_h": 0.1
     },
     {
       "source": "Livemint",
-      "title": "Best AI stocks to buy in India: Netweb, Persistent Systems, TCS, Anant Raj, Techno Electric, Hitachi Energy, Coforge",
-      "link": "https://www.livemint.com/market/stock-market-news/best-ai-stocks-to-buy-in-india-netweb-persistent-systems-tcs-anant-raj-techno-electric-hitachi-energy-coforge-11798705907440.html",
-      "summary": "Best AI stocks to buy in India: Market expert Pradip Halder has recommended 7 AI stocks to buy in India for long term: Netweb Technologies, Persistent Systems, TCS, Anant Raj, Techno Electric, Hitachi",
-      "age_h": 0.3
+      "title": "Paytm shares: BofA trims target despite strong Q3 outlook; should you buy One97 Communications stock",
+      "link": "https://www.livemint.com/market/stock-market-news/paytm-shares-bofa-trims-target-despite-strong-q3-outlook-should-you-buy-one97-communications-stock-11798713152534.html",
+      "summary": "Paytm shares: BofA has cut its Paytm share price target to  \u20b91,845 despite a strong Q3 earnings outlook. With the stock down nearly 8% in a month, should investors buy on dips?",
+      "age_h": 0.6
     },
     {
       "source": "Livemint",
-      "title": "US markets today: Palantir shares m-cap top $500 bn as stock doubles from June lows: Can it join $1 trn club in 2027?",
-      "link": "https://www.livemint.com/market/stock-market-news/us-markets-today-palantir-shares-m-cap-top-500-bn-as-stock-doubles-from-june-lows-can-it-join-1-trn-club-in-2027-11798704391666.html",
-      "summary": "Palantir briefly topped a $500 billion market value as shares hit a record, fueled by AI demand and strong contract wins. Revenue surged 96% in the third quarter, but analysts warn that its high valua",
+      "title": "Universal Cables shares jump 11% on volume surge - Smallcap stock delivers 500% return in 5 years - Check details",
+      "link": "https://www.livemint.com/market/stock-market-news/universal-cables-shares-jump-11-on-volume-surge-smallcap-stock-delivers-500-return-in-5-years-check-details-11798711566078.html",
+      "summary": "Universal Cables shares rose 10.67% to  \u20b91,034.90 on December 31, 2026, as trading volume surged, with weekly average volume up 8,758.12%. The stock has gained nearly 500% in five years. September-qua",
+      "age_h": 0.8
+    },
+    {
+      "source": "Livemint",
+      "title": "IPO market 2026: 141 companies raise record  \u20b91.98 lakh crore; Jio Platforms, NSE, SBI Funds top the list",
+      "link": "https://www.livemint.com/market/ipo/ipo-market-2026-141-companies-raise-record-rs-1-98-lakh-crore-jio-platforms-nse-sbi-funds-top-the-list-11798711785853.html",
+      "summary": "IPO Market 2026: A total of 141 companies launched their IPOs in 2026, raising a record  \u20b91.98 lakh crore. Jio Platforms, the National Stock Exchange and SBI Funds Management topped the list.",
       "age_h": 1.0
     },
     {
       "source": "Livemint",
-      "title": "Vedanta Aluminium buyback opens on January 1: Check closing date, buyback price, size, ratio, premium, stock returns",
-      "link": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-buyback-opens-on-january-1-check-closing-date-buyback-price-size-ratio-premium-stock-returns-11798702539357.html",
-      "summary": "Vedanta Aluminium plans to buy back up to 8 crore shares at  \u20b9425 each, for a total of  \u20b93,400 crore. The offer opens on January 1, 2027, and closes on January 7. The buyback price is nearly 21% above",
-      "age_h": 1.1
+      "title": "Dilip Buildcon shares rally nearly 14% in their biggest 1-day jump since Feb on heavy volumes, but snap a 3-year rally",
+      "link": "https://www.livemint.com/market/stock-market-news/dilip-buildcon-shares-rally-nearly-14-in-their-biggest-1-day-jump-since-feb-on-heavy-volumes-but-snap-a-3-year-rally-11798711778947.html",
+      "summary": "Dilip Buildcon shares surged 15.3% to  \u20b9387 on December 31, 2026, as trading volumes rose sharply. The company reported a record  \u20b933,081 crore order book, stronger quarterly revenue and profitability",
+      "age_h": 1.0
     },
     {
       "source": "Livemint",
-      "title": "Stock market holidays 2027: BSE, NSE to remain closed for 10 days in the new year | Check full official holiday calendar",
-      "link": "https://www.livemint.com/market/stock-market-news/stock-market-holidays-2027-bse-nse-to-remain-closed-for-10-days-in-the-new-year-check-full-official-holiday-calendar-11798703055001.html",
-      "summary": "Stock market holidays 2027: The Indian stock market will remain closed for 10 days in 2027 on account of various national and religious festivals, according to the official holiday calendar released b",
-      "age_h": 1.1
-    },
-    {
-      "source": "Livemint",
-      "title": "Mukul Agarwal-mentored fund buys 500,000 shares in this jewellery stock",
-      "link": "https://www.livemint.com/market/stock-market-news/mukul-agarwal-mentored-fund-buys-500-000-shares-in-this-jewellery-stock-11798702823378.html",
-      "summary": "Mukul Agarwal-mentored Sanshi Fund acquired 5 lakh shares of PNGS Reva Diamond Jewellery worth  \u20b925.2 crore through a bulk deal. Here's why.",
-      "age_h": 1.1
+      "title": "US stock market: AMD vs Nvidia - which AI chip stock is a better buy in 2027; comparison, analysis by experts",
+      "link": "https://www.livemint.com/market/stock-market-news/us-stock-market-amd-vs-nvidia-which-ai-chip-stock-is-a-better-buy-in-2027-comparison-analysis-by-experts-11798710665950.html",
+      "summary": "US stock market: AMD shares have more than doubled in 2026, while Nvidia stock has slumped nearly 28 per cent. Market experts, however, favour Nvidia over AMD for 2027. Read on to know why",
+      "age_h": 1.2
     }
   ]
 }
