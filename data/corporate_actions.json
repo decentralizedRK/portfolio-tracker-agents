@@ -1,6 +1,6 @@
 {
-  "date": "30 Dec 2026",
-  "timestamp": "2026-12-30T16:33:59.727176+05:30",
+  "date": "31 Dec 2026",
+  "timestamp": "2026-12-31T16:00:41.837146+05:30",
   "portfolio_actions": {
     "ADANIENT.NS": {
       "dividends": [],
@@ -385,6 +385,10 @@
         {
           "date": "2026-08-18",
           "amount": 0.71
+        },
+        {
+          "date": "2026-12-31",
+          "amount": 1.0
         }
       ],
       "splits": [],
@@ -405,6 +409,14 @@
     }
   },
   "highlights": [
+    {
+      "ticker": "RVNL.NS",
+      "display": "RVNL",
+      "type": "Dividend",
+      "date": "2026-12-31",
+      "detail": "\u20b91.00/share",
+      "in_portfolio": false
+    },
     {
       "ticker": "CAMS.NS",
       "display": "CAMS",
@@ -515,14 +527,6 @@
       "type": "Dividend",
       "date": "2026-08-13",
       "detail": "\u20b90.55/share",
-      "in_portfolio": true
-    },
-    {
-      "ticker": "CAMS.NS",
-      "display": "CAMS",
-      "type": "Dividend",
-      "date": "2026-08-12",
-      "detail": "\u20b92.50/share",
       "in_portfolio": true
     }
   ]
