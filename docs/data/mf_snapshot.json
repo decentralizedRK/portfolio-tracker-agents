@@ -1,10 +1,10 @@
 {
-  "timestamp": "2027-01-01T02:45:02.364043+05:30",
+  "timestamp": "2027-01-01T17:08:11.792482+05:30",
   "total_invested": 1360170.0,
   "total_current": 1570166.04,
   "total_pnl": 209996.04,
   "total_pnl_pct": 15.44,
-  "sip_recorded_today": 2,
+  "sip_recorded_today": 0,
   "funds": [
     {
       "scheme_code": "151853",
